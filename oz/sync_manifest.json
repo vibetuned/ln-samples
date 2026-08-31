@@ -1,0 +1,839 @@
+{
+ "book_id": "demo/oz",
+ "epub": "oz-sample.epub",
+ "span_class": "lnvox-beat",
+ "data_attr": "data-beat-id",
+ "total_beats": 57,
+ "matched": 57,
+ "unmatched": 203,
+ "match_confidence": {
+  "span-exact": 1305,
+  "exact": 5,
+  "anchored": 56,
+  "head-only": 3,
+  "tail-only": 20,
+  "backtrack": 0,
+  "fuzzy": 7
+ },
+ "silences": {
+  "intra_seconds": 0.25,
+  "inter_scene_seconds": 1.0,
+  "inter_chapter_seconds": 2.0
+ },
+ "sample": {
+  "window_start_seconds": 9679.513,
+  "window_end_seconds": 10399.513,
+  "of_book": "demo/oz"
+ },
+ "beats": [
+  {
+   "beat_id": "14_s11_b0022",
+   "data_beat_id": "14_s11_b0022",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 2.162,
+   "end_seconds": 20.859,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s12_b0001",
+   "data_beat_id": "14_s12_b0001",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Cowardly Lion",
+   "start_seconds": 40.806,
+   "end_seconds": 73.283,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s12_b0002",
+   "data_beat_id": "14_s12_b0002",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Cowardly Lion",
+   "start_seconds": 73.533,
+   "end_seconds": 80.155,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s13_b0000",
+   "data_beat_id": "14_s13_b0000",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 81.155,
+   "end_seconds": 92.166,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s13_b0001",
+   "data_beat_id": "14_s13_b0001",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 92.416,
+   "end_seconds": 108.727,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s13_b0002",
+   "data_beat_id": "14_s13_b0002",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 108.977,
+   "end_seconds": 127.602,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s13_b0003",
+   "data_beat_id": "14_s13_b0003",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 127.852,
+   "end_seconds": 135.573,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s13_b0004",
+   "data_beat_id": "14_s13_b0004",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Oz",
+   "start_seconds": 135.823,
+   "end_seconds": 144.155,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s13_b0005",
+   "data_beat_id": "14_s13_b0005",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 144.405,
+   "end_seconds": 145.656,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s13_b0006",
+   "data_beat_id": "14_s13_b0006",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Cowardly Lion",
+   "start_seconds": 145.906,
+   "end_seconds": 160.384,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s13_b0007",
+   "data_beat_id": "14_s13_b0007",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Oz",
+   "start_seconds": 160.634,
+   "end_seconds": 162.811,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s13_b0008",
+   "data_beat_id": "14_s13_b0008",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Cowardly Lion",
+   "start_seconds": 163.061,
+   "end_seconds": 170.478,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s13_b0009",
+   "data_beat_id": "14_s13_b0009",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 170.728,
+   "end_seconds": 178.621,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s13_b0010",
+   "data_beat_id": "14_s13_b0010",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Oz",
+   "start_seconds": 178.871,
+   "end_seconds": 191.893,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s13_b0011",
+   "data_beat_id": "14_s13_b0011",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 192.143,
+   "end_seconds": 218.907,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s14_b0001",
+   "data_beat_id": "14_s14_b0001",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Dorothy",
+   "start_seconds": 246.921,
+   "end_seconds": 250.694,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s14_b0002",
+   "data_beat_id": "14_s14_b0002",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Cowardly Lion",
+   "start_seconds": 250.944,
+   "end_seconds": 262.116,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s14_b0003",
+   "data_beat_id": "14_s14_b0003",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Dorothy",
+   "start_seconds": 262.366,
+   "end_seconds": 263.678,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s14_b0004",
+   "data_beat_id": "14_s14_b0004",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Cowardly Lion",
+   "start_seconds": 263.928,
+   "end_seconds": 266.253,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s14_b0005",
+   "data_beat_id": "14_s14_b0005",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "The Scarecrow",
+   "start_seconds": 266.503,
+   "end_seconds": 271.699,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s14_b0006",
+   "data_beat_id": "14_s14_b0006",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Tin Woodman",
+   "start_seconds": 271.949,
+   "end_seconds": 276.886,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s14_b0007",
+   "data_beat_id": "14_s14_b0007",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Dorothy",
+   "start_seconds": 277.136,
+   "end_seconds": 281.899,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s14_b0008",
+   "data_beat_id": "14_s14_b0008",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "The Green Girl",
+   "start_seconds": 282.149,
+   "end_seconds": 288.858,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s14_b0009",
+   "data_beat_id": "14_s14_b0009",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 289.108,
+   "end_seconds": 291.222,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s14_b0010",
+   "data_beat_id": "14_s14_b0010",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Dorothy",
+   "start_seconds": 291.472,
+   "end_seconds": 299.225,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s14_b0011",
+   "data_beat_id": "14_s14_b0011",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Cowardly Lion",
+   "start_seconds": 299.475,
+   "end_seconds": 307.148,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s14_b0012",
+   "data_beat_id": "14_s14_b0012",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "The Scarecrow",
+   "start_seconds": 307.398,
+   "end_seconds": 315.424,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s14_b0013",
+   "data_beat_id": "14_s14_b0013",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Tin Woodman",
+   "start_seconds": 315.674,
+   "end_seconds": 323.375,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s15_b0000",
+   "data_beat_id": "14_s15_b0000",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 324.375,
+   "end_seconds": 348.986,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s15_b0001",
+   "data_beat_id": "14_s15_b0001",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 349.236,
+   "end_seconds": 360.877,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s15_b0002",
+   "data_beat_id": "14_s15_b0002",
+   "chapter_id": "14",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 361.127,
+   "end_seconds": 379.941,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "14_s16_b0000",
+   "data_beat_id": "14_s16_b0000",
+   "chapter_id": "14",
+   "xhtml": "",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 380.941,
+   "end_seconds": 385.0,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "15_s1_b0000",
+   "data_beat_id": "15_s1_b0000",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 387.0,
+   "end_seconds": 412.477,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s1_b0001",
+   "data_beat_id": "15_s1_b0001",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Dorothy",
+   "start_seconds": 412.727,
+   "end_seconds": 417.542,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s1_b0002",
+   "data_beat_id": "15_s1_b0002",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Guardian of the Gates",
+   "start_seconds": 417.792,
+   "end_seconds": 423.613,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s1_b0003",
+   "data_beat_id": "15_s1_b0003",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Dorothy",
+   "start_seconds": 423.863,
+   "end_seconds": 426.793,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s1_b0004",
+   "data_beat_id": "15_s1_b0004",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Guardian of the Gates",
+   "start_seconds": 427.043,
+   "end_seconds": 437.831,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s1_b0005",
+   "data_beat_id": "15_s1_b0005",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "The Scarecrow",
+   "start_seconds": 438.081,
+   "end_seconds": 442.591,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s1_b0006",
+   "data_beat_id": "15_s1_b0006",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Guardian of the Gates",
+   "start_seconds": 442.841,
+   "end_seconds": 470.282,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s2_b0000",
+   "data_beat_id": "15_s2_b0000",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 471.282,
+   "end_seconds": 498.226,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s2_b0001",
+   "data_beat_id": "15_s2_b0001",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 498.476,
+   "end_seconds": 507.29,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s2_b0002",
+   "data_beat_id": "15_s2_b0002",
+   "chapter_id": "15",
+   "xhtml": "",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 507.54,
+   "end_seconds": 523.915,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s2_b0003",
+   "data_beat_id": "15_s2_b0003",
+   "chapter_id": "15",
+   "xhtml": "",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 524.165,
+   "end_seconds": 546.618,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s3_b0000",
+   "data_beat_id": "15_s3_b0000",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 547.618,
+   "end_seconds": 570.839,
+   "match_confidence": "anchored+pass2"
+  },
+  {
+   "beat_id": "15_s3_b0001",
+   "data_beat_id": "15_s3_b0001",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 571.089,
+   "end_seconds": 585.486,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s3_b0002",
+   "data_beat_id": "15_s3_b0002",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 585.736,
+   "end_seconds": 597.311,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s3_b0003",
+   "data_beat_id": "15_s3_b0003",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Wicked Witch of the East",
+   "start_seconds": 597.561,
+   "end_seconds": 602.237,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s3_b0004",
+   "data_beat_id": "15_s3_b0004",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "leader of the wolves",
+   "start_seconds": 602.487,
+   "end_seconds": 607.119,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s3_b0005",
+   "data_beat_id": "15_s3_b0005",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Wicked Witch of the East",
+   "start_seconds": 607.369,
+   "end_seconds": 620.181,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s3_b0006",
+   "data_beat_id": "15_s3_b0006",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "leader of the wolves",
+   "start_seconds": 620.431,
+   "end_seconds": 621.135,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s4_b0000",
+   "data_beat_id": "15_s4_b0000",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 626.221,
+   "end_seconds": 631.561,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s4_b0001",
+   "data_beat_id": "15_s4_b0001",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Tin Woodman",
+   "start_seconds": 631.811,
+   "end_seconds": 639.881,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s4_b0002",
+   "data_beat_id": "15_s4_b0002",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 640.131,
+   "end_seconds": 666.767,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s4_b0003",
+   "data_beat_id": "15_s4_b0003",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 667.017,
+   "end_seconds": 677.945,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s4_b0004",
+   "data_beat_id": "15_s4_b0004",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 678.195,
+   "end_seconds": 682.911,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s4_b0005",
+   "data_beat_id": "15_s4_b0005",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "The Scarecrow",
+   "start_seconds": 683.161,
+   "end_seconds": 684.548,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "15_s4_b0006",
+   "data_beat_id": "15_s4_b0006",
+   "chapter_id": "15",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 684.798,
+   "end_seconds": 709.685,
+   "match_confidence": "span-exact+pass2"
+  }
+ ],
+ "visual_elements": [
+  {
+   "src": "7536666518234472802_i154_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "14",
+   "after_beat_id": null,
+   "before_beat_id": "14_s11_b0022",
+   "trigger_seconds": 2.162,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i155_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "14",
+   "after_beat_id": "14_s12_b0002",
+   "before_beat_id": "14_s13_b0000",
+   "trigger_seconds": 81.155,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i158_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "14",
+   "after_beat_id": "14_s15_b0002",
+   "before_beat_id": "14_s16_b0000",
+   "trigger_seconds": 380.941,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i135_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "15",
+   "after_beat_id": null,
+   "before_beat_id": "15_s1_b0000",
+   "trigger_seconds": 387.0,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i136_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "15",
+   "after_beat_id": null,
+   "before_beat_id": "15_s1_b0000",
+   "trigger_seconds": 387.0,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i138_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "15",
+   "after_beat_id": null,
+   "before_beat_id": "15_s1_b0000",
+   "trigger_seconds": 387.0,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i140_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "15",
+   "after_beat_id": null,
+   "before_beat_id": "15_s1_b0000",
+   "trigger_seconds": 387.0,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i142_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "15",
+   "after_beat_id": null,
+   "before_beat_id": "15_s1_b0000",
+   "trigger_seconds": 387.0,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i143_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "15",
+   "after_beat_id": null,
+   "before_beat_id": "15_s1_b0000",
+   "trigger_seconds": 387.0,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i144_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "15",
+   "after_beat_id": null,
+   "before_beat_id": "15_s1_b0000",
+   "trigger_seconds": 387.0,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i148_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "15",
+   "after_beat_id": null,
+   "before_beat_id": "15_s1_b0000",
+   "trigger_seconds": 387.0,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i150_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "15",
+   "after_beat_id": null,
+   "before_beat_id": "15_s1_b0000",
+   "trigger_seconds": 387.0,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i152_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "15",
+   "after_beat_id": null,
+   "before_beat_id": "15_s1_b0000",
+   "trigger_seconds": 387.0,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i154_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "15",
+   "after_beat_id": null,
+   "before_beat_id": "15_s1_b0000",
+   "trigger_seconds": 387.0,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i155_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "15",
+   "after_beat_id": null,
+   "before_beat_id": "15_s1_b0000",
+   "trigger_seconds": 387.0,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i158_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "15",
+   "after_beat_id": null,
+   "before_beat_id": "15_s1_b0000",
+   "trigger_seconds": 387.0,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i160_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "15",
+   "after_beat_id": null,
+   "before_beat_id": "15_s1_b0000",
+   "trigger_seconds": 387.0,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i162_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "15",
+   "after_beat_id": null,
+   "before_beat_id": "15_s1_b0000",
+   "trigger_seconds": 387.0,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i163_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "15",
+   "after_beat_id": "15_s1_b0004",
+   "before_beat_id": "15_s1_b0005",
+   "trigger_seconds": 438.081,
+   "kind": "image"
+  },
+  {
+   "src": "7536666518234472802_i165_edit.jpg",
+   "xhtml": "OEBPS/7806717995680809871_43936-h-2.htm.xhtml",
+   "chapter_id": "15",
+   "after_beat_id": "15_s4_b0003",
+   "before_beat_id": "15_s4_b0004",
+   "trigger_seconds": 678.195,
+   "kind": "image"
+  }
+ ]
+}

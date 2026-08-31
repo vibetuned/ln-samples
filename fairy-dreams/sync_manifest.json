@@ -1,0 +1,402 @@
+{
+ "book_id": "demo/fairy-dreams",
+ "epub": "fairy-dreams-sample.epub",
+ "span_class": "lnvox-beat",
+ "data_attr": "data-beat-id",
+ "total_beats": 32,
+ "matched": 32,
+ "unmatched": 32,
+ "match_confidence": {
+  "span-exact": 509,
+  "exact": 2,
+  "anchored": 130,
+  "head-only": 11,
+  "tail-only": 13,
+  "backtrack": 0,
+  "fuzzy": 2
+ },
+ "silences": {
+  "intra_seconds": 0.25,
+  "inter_scene_seconds": 1.0,
+  "inter_chapter_seconds": 2.0
+ },
+ "sample": {
+  "window_start_seconds": 8794.786,
+  "window_end_seconds": 9514.786,
+  "of_book": "demo/fairy-dreams"
+ },
+ "beats": [
+  {
+   "beat_id": "07_s6_b0003",
+   "data_beat_id": "07_s6_b0003",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 3.522,
+   "end_seconds": 10.694,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "07_s6_b0004",
+   "data_beat_id": "07_s6_b0004",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Claude",
+   "start_seconds": 10.944,
+   "end_seconds": 16.888,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "07_s6_b0005",
+   "data_beat_id": "07_s6_b0005",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 17.138,
+   "end_seconds": 26.599,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "07_s7_b0000",
+   "data_beat_id": "07_s7_b0000",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 27.599,
+   "end_seconds": 38.287,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "07_s7_b0001",
+   "data_beat_id": "07_s7_b0001",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 38.537,
+   "end_seconds": 63.378,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "07_s7_b0002",
+   "data_beat_id": "07_s7_b0002",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 63.628,
+   "end_seconds": 96.789,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "07_s7_b0003",
+   "data_beat_id": "07_s7_b0003",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 97.039,
+   "end_seconds": 116.208,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "07_s7_b0004",
+   "data_beat_id": "07_s7_b0004",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Claude",
+   "start_seconds": 116.458,
+   "end_seconds": 119.602,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "07_s7_b0005",
+   "data_beat_id": "07_s7_b0005",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 119.852,
+   "end_seconds": 154.283,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "07_s8_b0000",
+   "data_beat_id": "07_s8_b0000",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 155.283,
+   "end_seconds": 173.694,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "07_s8_b0001",
+   "data_beat_id": "07_s8_b0001",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 173.944,
+   "end_seconds": 178.517,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "07_s8_b0002",
+   "data_beat_id": "07_s8_b0002",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 178.767,
+   "end_seconds": 210.685,
+   "match_confidence": "anchored"
+  },
+  {
+   "beat_id": "07_s8_b0003",
+   "data_beat_id": "07_s8_b0003",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 210.935,
+   "end_seconds": 241.745,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "07_s8_b0004",
+   "data_beat_id": "07_s8_b0004",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Frost-maiden",
+   "start_seconds": 241.995,
+   "end_seconds": 269.373,
+   "match_confidence": "head-only+pass2"
+  },
+  {
+   "beat_id": "07_s8_b0005",
+   "data_beat_id": "07_s8_b0005",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Frost-maiden",
+   "start_seconds": 269.623,
+   "end_seconds": 294.063,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "07_s8_b0006",
+   "data_beat_id": "07_s8_b0006",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Frost-maiden",
+   "start_seconds": 294.313,
+   "end_seconds": 309.405,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "07_s8_b0007",
+   "data_beat_id": "07_s8_b0007",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Frost-maiden",
+   "start_seconds": 309.655,
+   "end_seconds": 334.434,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "07_s8_b0008",
+   "data_beat_id": "07_s8_b0008",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Frost-maiden",
+   "start_seconds": 334.684,
+   "end_seconds": 374.323,
+   "match_confidence": "tail-only+pass2"
+  },
+  {
+   "beat_id": "07_s8_b0009",
+   "data_beat_id": "07_s8_b0009",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Frost-maiden",
+   "start_seconds": 374.573,
+   "end_seconds": 384.721,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "07_s8_b0010",
+   "data_beat_id": "07_s8_b0010",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 384.971,
+   "end_seconds": 414.184,
+   "match_confidence": "anchored"
+  },
+  {
+   "beat_id": "07_s8_b0011",
+   "data_beat_id": "07_s8_b0011",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 414.434,
+   "end_seconds": 424.38,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "07_s9_b0000",
+   "data_beat_id": "07_s9_b0000",
+   "chapter_id": "07",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 425.38,
+   "end_seconds": 439.0,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "08_s1_b0000",
+   "data_beat_id": "08_s1_b0000",
+   "chapter_id": "08",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-8.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 441.0,
+   "end_seconds": 474.152,
+   "match_confidence": "anchored"
+  },
+  {
+   "beat_id": "08_s1_b0001",
+   "data_beat_id": "08_s1_b0001",
+   "chapter_id": "08",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-8.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 474.402,
+   "end_seconds": 487.744,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "08_s1_b0002",
+   "data_beat_id": "08_s1_b0002",
+   "chapter_id": "08",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-8.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 487.994,
+   "end_seconds": 507.568,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "08_s1_b0003",
+   "data_beat_id": "08_s1_b0003",
+   "chapter_id": "08",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-8.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 507.818,
+   "end_seconds": 516.965,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "08_s1_b0004",
+   "data_beat_id": "08_s1_b0004",
+   "chapter_id": "08",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-8.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 517.215,
+   "end_seconds": 559.13,
+   "match_confidence": "anchored"
+  },
+  {
+   "beat_id": "08_s2_b0000",
+   "data_beat_id": "08_s2_b0000",
+   "chapter_id": "08",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-8.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 560.13,
+   "end_seconds": 586.124,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "08_s2_b0001",
+   "data_beat_id": "08_s2_b0001",
+   "chapter_id": "08",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-8.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 586.374,
+   "end_seconds": 619.506,
+   "match_confidence": "anchored"
+  },
+  {
+   "beat_id": "08_s2_b0002",
+   "data_beat_id": "08_s2_b0002",
+   "chapter_id": "08",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-8.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 619.756,
+   "end_seconds": 654.531,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "08_s2_b0003",
+   "data_beat_id": "08_s2_b0003",
+   "chapter_id": "08",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-8.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 654.781,
+   "end_seconds": 673.039,
+   "match_confidence": "span-exact"
+  },
+  {
+   "beat_id": "08_s2_b0004",
+   "data_beat_id": "08_s2_b0004",
+   "chapter_id": "08",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-8.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 673.289,
+   "end_seconds": 699.204,
+   "match_confidence": "anchored"
+  }
+ ],
+ "visual_elements": [
+  {
+   "src": "3660929363757875200_i_148.jpg",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-7.htm.xhtml",
+   "chapter_id": "07",
+   "after_beat_id": null,
+   "before_beat_id": "07_s6_b0003",
+   "trigger_seconds": 3.522,
+   "kind": "image"
+  },
+  {
+   "src": "3660929363757875200_i_156.jpg",
+   "xhtml": "OEBPS/6713348120918911573_76391-h-8.htm.xhtml",
+   "chapter_id": "08",
+   "after_beat_id": null,
+   "before_beat_id": "08_s1_b0000",
+   "trigger_seconds": 441.0,
+   "kind": "image"
+  }
+ ]
+}

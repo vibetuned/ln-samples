@@ -1,0 +1,577 @@
+{
+ "book_id": "demo/flatland",
+ "epub": "flatland-sample.epub",
+ "span_class": "lnvox-beat",
+ "data_attr": "data-beat-id",
+ "total_beats": 43,
+ "matched": 43,
+ "unmatched": 100,
+ "match_confidence": {
+  "span-exact": 605,
+  "exact": 17,
+  "anchored": 46,
+  "head-only": 6,
+  "tail-only": 11,
+  "backtrack": 0,
+  "fuzzy": 2
+ },
+ "silences": {
+  "intra_seconds": 0.25,
+  "inter_scene_seconds": 1.0,
+  "inter_chapter_seconds": 2.0
+ },
+ "sample": {
+  "window_start_seconds": 9572.364,
+  "window_end_seconds": 10292.364,
+  "of_book": "demo/flatland"
+ },
+ "beats": [
+  {
+   "beat_id": "19_s1_b0037",
+   "data_beat_id": "19_s1_b0037",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 56.987,
+   "end_seconds": 72.336,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "19_s2_b0000",
+   "data_beat_id": "19_s2_b0000",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 73.336,
+   "end_seconds": 85.798,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "19_s2_b0001",
+   "data_beat_id": "19_s2_b0001",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "The Monarch",
+   "start_seconds": 86.048,
+   "end_seconds": 92.094,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "19_s2_b0002",
+   "data_beat_id": "19_s2_b0002",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 92.344,
+   "end_seconds": 99.198,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "19_s2_b0003",
+   "data_beat_id": "19_s2_b0003",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "The Monarch",
+   "start_seconds": 99.448,
+   "end_seconds": 104.508,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "19_s2_b0004",
+   "data_beat_id": "19_s2_b0004",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Narrator",
+   "start_seconds": 104.758,
+   "end_seconds": 119.318,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "19_s2_b0005",
+   "data_beat_id": "19_s2_b0005",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Narrator",
+   "start_seconds": 119.568,
+   "end_seconds": 142.787,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "19_s2_b0006",
+   "data_beat_id": "19_s2_b0006",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 143.037,
+   "end_seconds": 145.104,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "19_s2_b0007",
+   "data_beat_id": "19_s2_b0007",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Narrator",
+   "start_seconds": 145.354,
+   "end_seconds": 147.473,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "19_s2_b0008",
+   "data_beat_id": "19_s2_b0008",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 147.723,
+   "end_seconds": 155.75,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "19_s3_b0000",
+   "data_beat_id": "19_s3_b0000",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 156.75,
+   "end_seconds": 158.102,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "19_s3_b0001",
+   "data_beat_id": "19_s3_b0001",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "The Monarch",
+   "start_seconds": 158.352,
+   "end_seconds": 188.506,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "19_s3_b0002",
+   "data_beat_id": "19_s3_b0002",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "The Monarch",
+   "start_seconds": 188.756,
+   "end_seconds": 220.098,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "19_s3_b0003",
+   "data_beat_id": "19_s3_b0003",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "The Monarch",
+   "start_seconds": 220.348,
+   "end_seconds": 229.596,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "19_s3_b0004",
+   "data_beat_id": "19_s3_b0004",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 229.846,
+   "end_seconds": 240.972,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "19_s3_b0005",
+   "data_beat_id": "19_s3_b0005",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "The Woman",
+   "start_seconds": 241.222,
+   "end_seconds": 275.137,
+   "match_confidence": "anchored+pass2"
+  },
+  {
+   "beat_id": "19_s3_b0006",
+   "data_beat_id": "19_s3_b0006",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "The Woman",
+   "start_seconds": 275.387,
+   "end_seconds": 306.499,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "19_s3_b0007",
+   "data_beat_id": "19_s3_b0007",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 306.749,
+   "end_seconds": 337.823,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "19_s3_b0008",
+   "data_beat_id": "19_s3_b0008",
+   "chapter_id": "19",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 338.073,
+   "end_seconds": 358.0,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s1_b0000",
+   "data_beat_id": "20_s1_b0000",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 360.0,
+   "end_seconds": 387.906,
+   "match_confidence": "anchored+pass2"
+  },
+  {
+   "beat_id": "20_s1_b0001",
+   "data_beat_id": "20_s1_b0001",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 388.156,
+   "end_seconds": 402.192,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s1_b0002",
+   "data_beat_id": "20_s1_b0002",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 402.442,
+   "end_seconds": 419.148,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s1_b0003",
+   "data_beat_id": "20_s1_b0003",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 419.398,
+   "end_seconds": 447.912,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s1_b0004",
+   "data_beat_id": "20_s1_b0004",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 448.162,
+   "end_seconds": 479.456,
+   "match_confidence": "anchored+pass2"
+  },
+  {
+   "beat_id": "20_s1_b0005",
+   "data_beat_id": "20_s1_b0005",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Narrator",
+   "start_seconds": 479.706,
+   "end_seconds": 490.21,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s1_b0006",
+   "data_beat_id": "20_s1_b0006",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 490.46,
+   "end_seconds": 496.483,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s1_b0007",
+   "data_beat_id": "20_s1_b0007",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "The Grandson",
+   "start_seconds": 496.733,
+   "end_seconds": 508.475,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s1_b0008",
+   "data_beat_id": "20_s1_b0008",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Narrator",
+   "start_seconds": 508.725,
+   "end_seconds": 516.484,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s1_b0009",
+   "data_beat_id": "20_s1_b0009",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 516.734,
+   "end_seconds": 545.505,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s1_b0010",
+   "data_beat_id": "20_s1_b0010",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 545.755,
+   "end_seconds": 554.947,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s1_b0011",
+   "data_beat_id": "20_s1_b0011",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "The Grandson",
+   "start_seconds": 555.197,
+   "end_seconds": 595.329,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s1_b0012",
+   "data_beat_id": "20_s1_b0012",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Narrator",
+   "start_seconds": 595.579,
+   "end_seconds": 601.136,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s1_b0013",
+   "data_beat_id": "20_s1_b0013",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 601.386,
+   "end_seconds": 631.122,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s1_b0014",
+   "data_beat_id": "20_s1_b0014",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 631.372,
+   "end_seconds": 642.64,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s1_b0015",
+   "data_beat_id": "20_s1_b0015",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Narrator",
+   "start_seconds": 642.89,
+   "end_seconds": 646.054,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s2_b0000",
+   "data_beat_id": "20_s2_b0000",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 647.054,
+   "end_seconds": 657.06,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s2_b0001",
+   "data_beat_id": "20_s2_b0001",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "The Wife",
+   "start_seconds": 657.31,
+   "end_seconds": 666.535,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s2_b0002",
+   "data_beat_id": "20_s2_b0002",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 666.785,
+   "end_seconds": 681.722,
+   "match_confidence": "anchored+pass2"
+  },
+  {
+   "beat_id": "20_s2_b0003",
+   "data_beat_id": "20_s2_b0003",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "The Wife",
+   "start_seconds": 681.972,
+   "end_seconds": 689.392,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s2_b0004",
+   "data_beat_id": "20_s2_b0004",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 689.642,
+   "end_seconds": 695.684,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s2_b0005",
+   "data_beat_id": "20_s2_b0005",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "Narrator",
+   "start_seconds": 695.934,
+   "end_seconds": 703.115,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s2_b0006",
+   "data_beat_id": "20_s2_b0006",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "narration",
+   "speaker": "Narrator",
+   "start_seconds": 703.365,
+   "end_seconds": 707.475,
+   "match_confidence": "span-exact+pass2"
+  },
+  {
+   "beat_id": "20_s2_b0007",
+   "data_beat_id": "20_s2_b0007",
+   "chapter_id": "20",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "type": "dialogue",
+   "speaker": "The Sphere",
+   "start_seconds": 707.725,
+   "end_seconds": 715.428,
+   "match_confidence": "span-exact+pass2"
+  }
+ ],
+ "visual_elements": [
+  {
+   "src": "3830261823795181257_i071.jpg",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "chapter_id": "19",
+   "after_beat_id": "19_s2_b0005",
+   "before_beat_id": "19_s2_b0006",
+   "trigger_seconds": 143.037,
+   "kind": "image"
+  },
+  {
+   "src": "3830261823795181257_i013.jpg",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "chapter_id": "20",
+   "after_beat_id": null,
+   "before_beat_id": "20_s1_b0000",
+   "trigger_seconds": 360.0,
+   "kind": "image"
+  },
+  {
+   "src": "3830261823795181257_i016.jpg",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "chapter_id": "20",
+   "after_beat_id": null,
+   "before_beat_id": "20_s1_b0000",
+   "trigger_seconds": 360.0,
+   "kind": "image"
+  },
+  {
+   "src": "3830261823795181257_i032.jpg",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "chapter_id": "20",
+   "after_beat_id": null,
+   "before_beat_id": "20_s1_b0000",
+   "trigger_seconds": 360.0,
+   "kind": "image"
+  },
+  {
+   "src": "3830261823795181257_i033.jpg",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "chapter_id": "20",
+   "after_beat_id": null,
+   "before_beat_id": "20_s1_b0000",
+   "trigger_seconds": 360.0,
+   "kind": "image"
+  },
+  {
+   "src": "3830261823795181257_i045.jpg",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "chapter_id": "20",
+   "after_beat_id": null,
+   "before_beat_id": "20_s1_b0000",
+   "trigger_seconds": 360.0,
+   "kind": "image"
+  },
+  {
+   "src": "3830261823795181257_i062.jpg",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "chapter_id": "20",
+   "after_beat_id": null,
+   "before_beat_id": "20_s1_b0000",
+   "trigger_seconds": 360.0,
+   "kind": "image"
+  },
+  {
+   "src": "3830261823795181257_i071.jpg",
+   "xhtml": "OEBPS/88248261182870619_45506-h-0.htm.xhtml",
+   "chapter_id": "20",
+   "after_beat_id": null,
+   "before_beat_id": "20_s1_b0000",
+   "trigger_seconds": 360.0,
+   "kind": "image"
+  }
+ ]
+}
