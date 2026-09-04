@@ -1,0 +1,1684 @@
+{
+  "scenario_id": "angel",
+  "title": "The Angel Intrudes",
+  "total_duration_seconds": 1171.214,
+  "intra_silence": 0.25,
+  "staging_pause": 1.0,
+  "inter_scene_silence": 0.75,
+  "lead_in_silence": 0.35,
+  "scenes": [
+    {
+      "scene_id": "01",
+      "title": "SCENE 1",
+      "start": 0.0,
+      "end": 1171.214,
+      "entries": [
+        {
+          "start": 0.0,
+          "end": 0.0,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Washington Square by moonlight. A stream of Greenwich Villagers hurrying across to the Brevoort before the doors are locked. In their wake a sleepy policeman. The policeman stops suddenly on seeing an Angel with shining garments and great white wings, who has just appeared out of nowhere.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 0.0,
+          "end": 2.982,
+          "type": "dialogue",
+          "speaker": "THE POLICEMAN",
+          "text": "Hey, you!",
+          "direction": "authoritative, sudden",
+          "emotion": "fear"
+        },
+        {
+          "start": 3.232,
+          "end": 6.805,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "(haughtily, turning) Sir! Are you addressing me?",
+          "direction": "haughty, offended",
+          "emotion": "disgust"
+        },
+        {
+          "start": 7.055,
+          "end": 12.536,
+          "type": "dialogue",
+          "speaker": "THE POLICEMAN",
+          "text": "(severely) Yes, an' I've a good mind to lock you up.",
+          "direction": "stern, threatening",
+          "emotion": "anger"
+        },
+        {
+          "start": 12.786,
+          "end": 18.656,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "(surprised and indignant) How very inhospitable! Is that the way you treat strangers?",
+          "direction": "indignant, shocked",
+          "emotion": "surprise"
+        },
+        {
+          "start": 18.906,
+          "end": 25.969,
+          "type": "dialogue",
+          "speaker": "THE POLICEMAN",
+          "text": "Don't you know it's agen the law of New York to parade the streets in a masquerade costume?",
+          "direction": "matter-of-fact, questioning",
+          "emotion": "calm"
+        },
+        {
+          "start": 26.219,
+          "end": 33.565,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "No. I didn't know. You see, I've just arrived this minute from Heaven.",
+          "direction": "reverent, awe-struck",
+          "emotion": "joy"
+        },
+        {
+          "start": 33.815,
+          "end": 45.218,
+          "type": "dialogue",
+          "speaker": "THE POLICEMAN",
+          "text": "Ye look it. (Taking his arm kindly) See here, me lad, you've been drinkin' too many of them stingers. Ye'd better take a taxi and go home.",
+          "direction": "kind, paternal",
+          "emotion": "calm"
+        },
+        {
+          "start": 45.468,
+          "end": 49.716,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "What! So soon?",
+          "direction": "bewildered, high-pitched",
+          "emotion": "surprise"
+        },
+        {
+          "start": 49.966,
+          "end": 59.957,
+          "type": "dialogue",
+          "speaker": "THE POLICEMAN",
+          "text": "I know how ye feel. I've been that way meself. But I can't leave ye go traipsin' about in skirts.",
+          "direction": "sympathetic, weary",
+          "emotion": "calm"
+        },
+        {
+          "start": 60.207,
+          "end": 70.548,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "(drawing away) Sir, I'm not traipsing about. I am attending to important business, and I must ask you not to detain me.",
+          "direction": "distanced, formal",
+          "emotion": "fear"
+        },
+        {
+          "start": 70.798,
+          "end": 80.547,
+          "type": "dialogue",
+          "speaker": "THE POLICEMAN",
+          "text": "(suspiciously) Not so fast, me laddie-buck. What business have you at this hour of the night? Tell me that.",
+          "direction": "suspicious, probing",
+          "emotion": "fear"
+        },
+        {
+          "start": 80.797,
+          "end": 89.639,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "I don't mind telling you. It concerns a mortal called James Pendleton.",
+          "direction": "matter-of-fact",
+          "emotion": "calm"
+        },
+        {
+          "start": 89.889,
+          "end": 96.92,
+          "type": "dialogue",
+          "speaker": "THE POLICEMAN",
+          "text": "(genial again) Aha! So you're a friend of Jimmy Pendleton's, are you?",
+          "direction": "genial, friendly",
+          "emotion": "joy"
+        },
+        {
+          "start": 97.17,
+          "end": 102.696,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "Not exactly. I am his Guardian Angel.",
+          "direction": "solemn, profound",
+          "emotion": "surprise"
+        },
+        {
+          "start": 102.946,
+          "end": 111.68,
+          "type": "dialogue",
+          "speaker": "THE POLICEMAN",
+          "text": "Well, faith, he needs one! Come, me b'y, I'll see ye safe to his door.",
+          "direction": "jovial, eager",
+          "emotion": "joy"
+        },
+        {
+          "start": 111.93,
+          "end": 119.336,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "Thank you. But, if you don't mind, I prefer to go alone.",
+          "direction": "polite, firm",
+          "emotion": "calm"
+        },
+        {
+          "start": 119.336,
+          "end": 120.336,
+          "type": "staging",
+          "speaker": "",
+          "text": "[He turns away.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 120.336,
+          "end": 122.151,
+          "type": "dialogue",
+          "speaker": "THE POLICEMAN",
+          "text": "Good night to you, then.",
+          "direction": "dismissive, casual",
+          "emotion": "calm"
+        },
+        {
+          "start": 122.151,
+          "end": 123.151,
+          "type": "staging",
+          "speaker": "",
+          "text": "[He idly watches the angelic figure walk away, and then stares with amazement as it spreads its wings and soars to the top of Washington Arch. Pausing there a moment, it soars again in the air, and is seen wafting its way over the neighbouring housetops to the northeast. The policeman shakes his head in disapproval.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 122.151,
+          "end": 123.151,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Jimmy Pendleton is dozing in an easy chair before the grate-fire in his studio in Washington Mews. A yellow-backed French novel has fallen from his knee to the floor. It is Anatole France's \"La Revolte des Anges\". A suitcase stands beside the chair. Jimmy is evidently about to go on some journey.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 122.151,
+          "end": 123.151,
+          "type": "staging",
+          "speaker": "",
+          "text": "[A clock begins to strike somewhere. Jimmy Pendleton awakes.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 123.151,
+          "end": 137.462,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "What a queer dream! (He looks at his watch.) Twelve o'clock. The taxi ought to be here. (He takes two tickets from his pocket, looks at them, and puts them back. Then he commences to pace nervously up and down the room, muttering to himself) --Fool! Idiot! Imbecile! (He is not, so that you could notice it, any of these things. He is a very handsome man of forty. There is the blast of an auto-horn outside. He makes an angry gesture.) Too late! That's the taxi. (But he stands uncertainly in the middle of the floor. There is a loud pounding on the knocker.) Yes, yes!",
+          "direction": "frantic, muttering",
+          "emotion": "fear"
+        },
+        {
+          "start": 137.462,
+          "end": 138.462,
+          "type": "staging",
+          "speaker": "",
+          "text": "[He makes a movement toward the door, when it suddenly opens, and a lovely lady enters. He stares at her in surprise.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 138.462,
+          "end": 139.493,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Annabelle!",
+          "direction": "gasping, breathless",
+          "emotion": "surprise"
+        },
+        {
+          "start": 139.493,
+          "end": 140.493,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Annabelle is little. Annabelle's petulant upturned lips are rosebud red. Annabelle's round eyes are baby-blue. Annabelle is--young.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 140.493,
+          "end": 149.748,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "Yes! It's me! (There is a tiny lisp in Annabelle's speech.) I got tired of waiting, and the door was unlocked, so I came right in.",
+          "direction": "bright, lisping",
+          "emotion": "joy"
+        },
+        {
+          "start": 149.998,
+          "end": 150.904,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Well!",
+          "direction": "stunned, short",
+          "emotion": "surprise"
+        },
+        {
+          "start": 151.154,
+          "end": 152.975,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(hurt) Aren't you glad to see me?",
+          "direction": "pouty, wounded",
+          "emotion": "sadness"
+        },
+        {
+          "start": 153.225,
+          "end": 159.92,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "I'm--delighted. But--but--I thought we were to meet at the station.",
+          "direction": "stammering, hesitant",
+          "emotion": "sadness"
+        },
+        {
+          "start": 160.17,
+          "end": 161.528,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "So we were.",
+          "direction": "flat, matter-of-fact",
+          "emotion": "calm"
+        },
+        {
+          "start": 161.778,
+          "end": 163.952,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "You haven't changed your mind?",
+          "direction": "anxious, searching",
+          "emotion": "fear"
+        },
+        {
+          "start": 164.202,
+          "end": 165.158,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "No. . . .",
+          "direction": "trailing off",
+          "emotion": "calm"
+        },
+        {
+          "start": 165.408,
+          "end": 167.71,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Er--good.",
+          "direction": "awkward, forced",
+          "emotion": "calm"
+        },
+        {
+          "start": 167.96,
+          "end": 168.692,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "But--",
+          "direction": "tentative",
+          "emotion": "sadness"
+        },
+        {
+          "start": 168.942,
+          "end": 169.847,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Yes--?",
+          "direction": "uncertain, questioning",
+          "emotion": "fear"
+        },
+        {
+          "start": 170.097,
+          "end": 172.81,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "I got to wondering. . . . (She drifts to the easy chair in front of the fire.)",
+          "direction": "dreamy, drifting",
+          "emotion": "sadness"
+        },
+        {
+          "start": 173.06,
+          "end": 175.111,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Wondering . . . about what? (He looks at his watch.)",
+          "direction": "anxious, checking watch",
+          "emotion": "fear"
+        },
+        {
+          "start": 175.361,
+          "end": 178.568,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "About love. . . .",
+          "direction": "whispered, heavy",
+          "emotion": "sadness"
+        },
+        {
+          "start": 178.818,
+          "end": 187.984,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Well . . . (He lights a cigarette) --it's a subject that can stand a good deal of wondering about. I've wondered about it myself.",
+          "direction": "philosophical, weary",
+          "emotion": "calm"
+        },
+        {
+          "start": 188.234,
+          "end": 194.651,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "That's just it--you speak so cynically about it. I don't believe you're in love with me at all!",
+          "direction": "accusatory, sharp",
+          "emotion": "anger"
+        },
+        {
+          "start": 194.901,
+          "end": 199.132,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Nonsense! Of course I'm in love with you.",
+          "direction": "defensive, passionate",
+          "emotion": "joy"
+        },
+        {
+          "start": 199.382,
+          "end": 201.239,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(sadly) No you're not.",
+          "direction": "dejected, quiet",
+          "emotion": "sadness"
+        },
+        {
+          "start": 201.489,
+          "end": 204.265,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(angrily) But I tell you I am!",
+          "direction": "explosive, desperate",
+          "emotion": "anger"
+        },
+        {
+          "start": 204.515,
+          "end": 208.198,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "No. . . .",
+          "direction": "withdrawn",
+          "emotion": "sadness"
+        },
+        {
+          "start": 208.448,
+          "end": 210.511,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Foolish child!",
+          "direction": "scolding, harsh",
+          "emotion": "anger"
+        },
+        {
+          "start": 210.761,
+          "end": 217.373,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "Well, let's not quarrel about it. We'll talk about something else.",
+          "direction": "placating, soft",
+          "emotion": "calm"
+        },
+        {
+          "start": 217.623,
+          "end": 230.54,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(vehemently) What do you suppose this insanity is if it is not love? What do you imagine leads me to this preposterous escapade, if not that preposterous passion?",
+          "direction": "vehement, frantic",
+          "emotion": "anger"
+        },
+        {
+          "start": 230.79,
+          "end": 232.94,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "That isn't the way I love you.",
+          "direction": "melancholy, steady",
+          "emotion": "sadness"
+        },
+        {
+          "start": 233.19,
+          "end": 235.256,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Then why do you come with me?",
+          "direction": "demanding, sharp",
+          "emotion": "anger"
+        },
+        {
+          "start": 235.506,
+          "end": 239.354,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "Perhaps I'm not coming.",
+          "direction": "uncertain, retreating",
+          "emotion": "sadness"
+        },
+        {
+          "start": 239.604,
+          "end": 268.376,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Yes you are. It's foolish--mad--wicked--but you're coming. (She begins to cry softly.) If not--ten minutes away is safety and peace and comfort. Shall I call a taxi for you? (She shakes her head.) No, I thought not. Oh, it's love all right. . . . Antony and Cleopatra defying the Mann Act! Romance! Beauty! Adventure! How can you doubt it?",
+          "direction": "manic, escalating",
+          "emotion": "fear"
+        },
+        {
+          "start": 268.626,
+          "end": 271.09,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "I hate you!",
+          "direction": "sharp, crying out",
+          "emotion": "anger"
+        },
+        {
+          "start": 271.34,
+          "end": 279.715,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(cheerfully) I don't mind. (Smiling) I rather hate you myself. And that's the final proof that this is love.",
+          "direction": "mocking, lighthearted",
+          "emotion": "joy"
+        },
+        {
+          "start": 279.965,
+          "end": 285.714,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(sobbing) I thought love was something quite--different!",
+          "direction": "sobbing, heartbroken",
+          "emotion": "sadness"
+        },
+        {
+          "start": 285.964,
+          "end": 297.149,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "You thought it was beautiful. It isn't. It's just blithering, blathering folly. We'll both regret it tomorrow.",
+          "direction": "sobering, realistic",
+          "emotion": "calm"
+        },
+        {
+          "start": 297.399,
+          "end": 298.528,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "I Won't!",
+          "direction": "defiant, sharp",
+          "emotion": "anger"
+        },
+        {
+          "start": 298.778,
+          "end": 304.337,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Yes you will. It's human nature. Face the facts.",
+          "direction": "didactic, firm",
+          "emotion": "calm"
+        },
+        {
+          "start": 304.587,
+          "end": 311.857,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(tearfully) Facing the facts is one thing and being in love is another.",
+          "direction": "tearful, lingering",
+          "emotion": "sadness"
+        },
+        {
+          "start": 312.107,
+          "end": 318.427,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Quite so. Well, how long do you think your love for me will last?",
+          "direction": "probing, steady",
+          "emotion": "calm"
+        },
+        {
+          "start": 318.677,
+          "end": 320.974,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "For ever!",
+          "direction": "exultant, pure",
+          "emotion": "joy"
+        },
+        {
+          "start": 321.224,
+          "end": 329.251,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "H'm! I predict that you will fall in love with the next man you meet.",
+          "direction": "skeptical, dry",
+          "emotion": "calm"
+        },
+        {
+          "start": 329.501,
+          "end": 331.978,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "I think you're perfectly horrid.",
+          "direction": "bitter, sharp",
+          "emotion": "anger"
+        },
+        {
+          "start": 332.228,
+          "end": 357.744,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "So do I. I disapprove of myself violently. I'm a doddering lunatic, incapable of thinking of anything but you. I can't work. I can't eat, I can't sleep. I'm no use to the world. I'm not a man, I'm a mess. I'm about to do something silly because I can't do anything else.",
+          "direction": "self-loathing, frantic",
+          "emotion": "fear"
+        },
+        {
+          "start": 357.994,
+          "end": 360.037,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(pouting) You've no respect for me.",
+          "direction": "pouting, hurt",
+          "emotion": "sadness"
+        },
+        {
+          "start": 360.287,
+          "end": 364.286,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "None whatever. I love you. And I'm going to carry you off.",
+          "direction": "obsessive, intense",
+          "emotion": "joy"
+        },
+        {
+          "start": 364.536,
+          "end": 366.423,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "You're a brute.",
+          "direction": "reproachful",
+          "emotion": "anger"
+        },
+        {
+          "start": 366.673,
+          "end": 369.841,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Absolutely. I'd advise you to go straight home.",
+          "direction": "logical, detached",
+          "emotion": "calm"
+        },
+        {
+          "start": 370.091,
+          "end": 373.214,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(defiantly) Perhaps I shall!",
+          "direction": "defiant, sharp",
+          "emotion": "anger"
+        },
+        {
+          "start": 373.464,
+          "end": 383.896,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Then go quick. (He takes out his watch.) In one minute, if you are still here, I shall pick you up and carry you off to South America.--Quick! there's the door!",
+          "direction": "urgent, commanding",
+          "emotion": "fear"
+        },
+        {
+          "start": 384.146,
+          "end": 386.205,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(faintly) I--I want to go. . . .",
+          "direction": "weak, yearning",
+          "emotion": "sadness"
+        },
+        {
+          "start": 386.455,
+          "end": 391.447,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Well, why don't you? . . . Thirty seconds!",
+          "direction": "impatient, ticking",
+          "emotion": "fear"
+        },
+        {
+          "start": 391.697,
+          "end": 394.205,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "I--I can't!",
+          "direction": "desperate, choked",
+          "emotion": "sadness"
+        },
+        {
+          "start": 394.455,
+          "end": 404.545,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(shutting his watch) Time's up. The die is cast! (He lifts her from the chair. She clings to him helplessly.) My darling! My treasure! My beloved!--Idiot that I am!",
+          "direction": "ecstatic, weeping",
+          "emotion": "joy"
+        },
+        {
+          "start": 404.545,
+          "end": 405.545,
+          "type": "staging",
+          "speaker": "",
+          "text": "[He kisses her fiercely.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 405.545,
+          "end": 410.235,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(struggling in his arms) No! No! No! Stop!",
+          "direction": "struggling, panicked",
+          "emotion": "fear"
+        },
+        {
+          "start": 410.485,
+          "end": 411.641,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Never!",
+          "direction": "possessive, fierce",
+          "emotion": "anger"
+        },
+        {
+          "start": 411.891,
+          "end": 419.133,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "Stop! Please! Please! Oh! . . .",
+          "direction": "pleading, terrified",
+          "emotion": "fear"
+        },
+        {
+          "start": 419.383,
+          "end": 424.75,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "(politely) I hope I am not intruding?",
+          "direction": "polite, airy",
+          "emotion": "calm"
+        },
+        {
+          "start": 425.0,
+          "end": 427.58,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Why--why--not exactly!",
+          "direction": "flustered, stammering",
+          "emotion": "surprise"
+        },
+        {
+          "start": 427.83,
+          "end": 431.05,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(in his arms, indignantly) Jimmy! who is that man?",
+          "direction": "indignant, sharp",
+          "emotion": "anger"
+        },
+        {
+          "start": 431.3,
+          "end": 435.935,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(becoming aware of her and putting her down carefully) I--why--the fact is, I don't--",
+          "direction": "confused, hesitant",
+          "emotion": "fear"
+        },
+        {
+          "start": 436.185,
+          "end": 441.26,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "The fact is, madam, I am his Guardian Angel.",
+          "direction": "solemn, majestic",
+          "emotion": "calm"
+        },
+        {
+          "start": 441.51,
+          "end": 445.027,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "An Angel! Oh!",
+          "direction": "awed, breathless",
+          "emotion": "surprise"
+        },
+        {
+          "start": 445.277,
+          "end": 450.192,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "Tell me, have I intruded?",
+          "direction": "gentle, inquiring",
+          "emotion": "calm"
+        },
+        {
+          "start": 450.442,
+          "end": 453.834,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "No, not at all!",
+          "direction": "eager, bright",
+          "emotion": "joy"
+        },
+        {
+          "start": 454.084,
+          "end": 472.924,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "Thank you for reassuring me. I feared for a moment that I had made an inopportune entrance. I was about to suggest that I withdraw until you had finished the--er--ceremony--which I seem to have interrupted.",
+          "direction": "humble, formal",
+          "emotion": "calm"
+        },
+        {
+          "start": 473.174,
+          "end": 477.781,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(surprised) But wasn't that what you came for--to interrupt?",
+          "direction": "bewildered, quick",
+          "emotion": "surprise"
+        },
+        {
+          "start": 478.031,
+          "end": 482.131,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "I beg your pardon!",
+          "direction": "confused, high",
+          "emotion": "surprise"
+        },
+        {
+          "start": 482.381,
+          "end": 492.201,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(bewilderedly) I mean--if you are my Guardian Angel, and all that sort of thing, you must have come to--to interfere!",
+          "direction": "bewildered, searching",
+          "emotion": "surprise"
+        },
+        {
+          "start": 492.451,
+          "end": 500.807,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "I hope you will not think I would be capable of such presumption.",
+          "direction": "modest, steady",
+          "emotion": "calm"
+        },
+        {
+          "start": 501.057,
+          "end": 507.115,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(puzzled) You don't want to--so to speak--reform me?",
+          "direction": "puzzled, hesitant",
+          "emotion": "fear"
+        },
+        {
+          "start": 507.365,
+          "end": 514.353,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "Not at all. Why, I scarcely know you!",
+          "direction": "dismissive, light",
+          "emotion": "calm"
+        },
+        {
+          "start": 514.603,
+          "end": 519.847,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "But you're my--my Guardian Angel, you say?",
+          "direction": "doubting, stammering",
+          "emotion": "fear"
+        },
+        {
+          "start": 520.097,
+          "end": 538.702,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "Ah, yes, to be sure. But the relation of angelic guardianship has for some hundreds of years been a purely nominal one. We have come to feel that it is best to allow mortals to attend to their own affairs.",
+          "direction": "informative, serene",
+          "emotion": "calm"
+        },
+        {
+          "start": 538.952,
+          "end": 540.779,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(abruptly) Then what did you come for?",
+          "direction": "abrupt, demanding",
+          "emotion": "anger"
+        },
+        {
+          "start": 541.029,
+          "end": 557.191,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "For a change. One becomes tired of familiar scenes. And I thought that perhaps my relationship to you might serve in lieu of an introduction. I wanted to be among friends.",
+          "direction": "friendly, conversational",
+          "emotion": "calm"
+        },
+        {
+          "start": 557.441,
+          "end": 559.909,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Oh--I see.",
+          "direction": "resigned, soft",
+          "emotion": "calm"
+        },
+        {
+          "start": 560.159,
+          "end": 565.475,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "Of course. We're delighted to have you with us. Won't you sit down? (She leads the way to the fire.)",
+          "direction": "welcoming, bright",
+          "emotion": "joy"
+        },
+        {
+          "start": 565.725,
+          "end": 572.705,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "(perching on back of one of the big chairs) If you don't mind! My wings, you know.",
+          "direction": "modest, slightly awkward",
+          "emotion": "calm"
+        },
+        {
+          "start": 572.955,
+          "end": 576.529,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(hesitantly) Have a cigarette?",
+          "direction": "hesitant, tentative",
+          "emotion": "fear"
+        },
+        {
+          "start": 576.779,
+          "end": 595.11,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "Thank you. (He takes one.) I am most anxious to learn the more important of your earthly arts and sciences. Please correct me if I go wrong. This is my first attempt, remember. He blows out a puff of smoke.",
+          "direction": "eager, studious",
+          "emotion": "joy"
+        },
+        {
+          "start": 595.36,
+          "end": 597.78,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(from the settle) You're doing it very nicely.",
+          "direction": "encouraging, sweet",
+          "emotion": "joy"
+        },
+        {
+          "start": 598.03,
+          "end": 603.369,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "It is incense to the mind.",
+          "direction": "poetic, serene",
+          "emotion": "calm"
+        },
+        {
+          "start": 603.619,
+          "end": 606.962,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(laughing, blowing a series of smoke rings) You must learn to do it like this!",
+          "direction": "laughing, playful",
+          "emotion": "joy"
+        },
+        {
+          "start": 607.212,
+          "end": 615.005,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "(in awe) That is too wonderful an art. I fear I can never learn it!",
+          "direction": "awed, breathless",
+          "emotion": "surprise"
+        },
+        {
+          "start": 615.255,
+          "end": 618.971,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "I will teach you.",
+          "direction": "determined, sweet",
+          "emotion": "joy"
+        },
+        {
+          "start": 619.221,
+          "end": 626.234,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "(earnestly) If you were my teacher, I think I could learn anything.",
+          "direction": "earnest, devoted",
+          "emotion": "joy"
+        },
+        {
+          "start": 626.234,
+          "end": 627.234,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Annabelle giggles charmingly.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 627.234,
+          "end": 628.889,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(embarrassed) Really, Annabelle...!",
+          "direction": "embarrassed, flustered",
+          "emotion": "fear"
+        },
+        {
+          "start": 629.139,
+          "end": 630.369,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "What's the matter?",
+          "direction": "curious, light",
+          "emotion": "calm"
+        },
+        {
+          "start": 630.619,
+          "end": 635.614,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Ordinarily I wouldn't mind your flirting with strangers, but...",
+          "direction": "hesitant, awkward",
+          "emotion": "fear"
+        },
+        {
+          "start": 635.864,
+          "end": 639.383,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(indignantly) Jimmy! How can you?",
+          "direction": "indignant, sharp",
+          "emotion": "anger"
+        },
+        {
+          "start": 639.633,
+          "end": 650.648,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "It was my fault, I'm sure--if fault there was. But what is it--to flirt? You see, I wish to learn everything.",
+          "direction": "innocent, inquisitive",
+          "emotion": "calm"
+        },
+        {
+          "start": 650.898,
+          "end": 652.706,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "I hope you never learn that.",
+          "direction": "protective, soft",
+          "emotion": "sadness"
+        },
+        {
+          "start": 652.956,
+          "end": 655.478,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "I put myself in your hands.",
+          "direction": "devoted, humble",
+          "emotion": "calm"
+        },
+        {
+          "start": 655.728,
+          "end": 660.405,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Er--would you like a--drink?",
+          "direction": "awkward, stammering",
+          "emotion": "fear"
+        },
+        {
+          "start": 660.655,
+          "end": 671.048,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "Thank you. I am very thirsty. (Taking the glass.) This is very different from what we have in Heaven. (He tastes it. A look of gratified surprise appears on his face.) And much better! (He drains the glass and hands it back.) May I have some more?",
+          "direction": "gratified, delighted",
+          "emotion": "joy"
+        },
+        {
+          "start": 671.298,
+          "end": 672.791,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "Be careful!",
+          "direction": "worried, sharp",
+          "emotion": "fear"
+        },
+        {
+          "start": 673.041,
+          "end": 678.406,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "What should I be careful of?",
+          "direction": "curious, innocent",
+          "emotion": "surprise"
+        },
+        {
+          "start": 678.656,
+          "end": 682.455,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "Don't drink too much of that--if it's the first time.",
+          "direction": "maternal, warning",
+          "emotion": "fear"
+        },
+        {
+          "start": 682.705,
+          "end": 689.395,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "Why not? It is an excellent drink.",
+          "direction": "enthusiastic, bright",
+          "emotion": "joy"
+        },
+        {
+          "start": 689.645,
+          "end": 698.656,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(laughing) The maternal instinct! She is afraid you may make yourself--ridiculous.",
+          "direction": "laughing, mocking",
+          "emotion": "joy"
+        },
+        {
+          "start": 698.906,
+          "end": 720.444,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "Angels do not care for appearances. (He stands up magnificently in the chair, towering above them.) Besides . . . (refilling his glass) I feel that you do an injustice to this drink. Already it has made a new being of me. (He looks at Annabelle.) I feel an emotion that I have never known before. If I were in heaven, I should sing.",
+          "direction": "magnificent, ecstatic",
+          "emotion": "joy"
+        },
+        {
+          "start": 720.694,
+          "end": 725.142,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "Oh! Won't you sing?",
+          "direction": "excited, eager",
+          "emotion": "joy"
+        },
+        {
+          "start": 725.142,
+          "end": 726.142,
+          "type": "staging",
+          "speaker": "",
+          "text": "The fact is, I know nothing but hymns. And I'm tired of them. That was one reason why I left heaven. And this robe. . . (He descends to the floor, viewing his garment with disapproval.) Have you an extra suit of clothes you could lend me?",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 726.142,
+          "end": 732.825,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(reflectively) Yes, I think I have some things that might fit. (The Angel waits.) Do you want them now? I'll look.",
+          "direction": "reflective, thoughtful",
+          "emotion": "calm"
+        },
+        {
+          "start": 732.825,
+          "end": 733.825,
+          "type": "staging",
+          "speaker": "",
+          "text": "[He goes into the bedroom. . . The Angel looks at Annabelle until his gaze becomes insupportable, and she covers her eyes. Then he comes over to her side.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 733.825,
+          "end": 739.255,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "(gravely) I am very much afraid of you. (He takes her hands in his.)",
+          "direction": "grave, intimate",
+          "emotion": "fear"
+        },
+        {
+          "start": 739.505,
+          "end": 743.178,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(smiling) One would never guess it!",
+          "direction": "smiling, light",
+          "emotion": "joy"
+        },
+        {
+          "start": 743.428,
+          "end": 769.429,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "I am more afraid of you than I was of God. But even though I fear you, I must come close to you, and touch you. I feel a strange, new emotion like fire in my veins. This world has become beautiful to me because you are in it. I want to stay here so that I may be with you. . . .",
+          "direction": "passionate, yearning",
+          "emotion": "joy"
+        },
+        {
+          "start": 769.679,
+          "end": 772.243,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(shaken, but doubting) For how long?",
+          "direction": "shaken, doubting",
+          "emotion": "fear"
+        },
+        {
+          "start": 772.493,
+          "end": 777.005,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "For ever. . . .",
+          "direction": "eternal, steady",
+          "emotion": "joy"
+        },
+        {
+          "start": 777.255,
+          "end": 778.624,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(in his arms) Darling!",
+          "direction": "ecstatic, weeping",
+          "emotion": "joy"
+        },
+        {
+          "start": 778.874,
+          "end": 788.917,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "I am so ignorant! There is something I want to do right now, only I do not know how to go about it properly.",
+          "direction": "shy, hesitant",
+          "emotion": "fear"
+        },
+        {
+          "start": 788.917,
+          "end": 789.917,
+          "type": "staging",
+          "speaker": "",
+          "text": "[He bends shyly toward her lips.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 789.917,
+          "end": 793.633,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "I will teach you.",
+          "direction": "devoted, certain",
+          "emotion": "joy"
+        },
+        {
+          "start": 793.633,
+          "end": 794.633,
+          "type": "staging",
+          "speaker": "",
+          "text": "[She kisses him.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 794.633,
+          "end": 799.961,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "Heaven was nothing to this.",
+          "direction": "ecstatic, breathless",
+          "emotion": "joy"
+        },
+        {
+          "start": 799.961,
+          "end": 800.961,
+          "type": "staging",
+          "speaker": "",
+          "text": "[They kiss again. . . . Enter Jimmy, with an old suit of clothes over his arm. He pauses in dumbfounderment. At last he regains his voice.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 800.961,
+          "end": 801.867,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Well!",
+          "direction": "stunned, short",
+          "emotion": "surprise"
+        },
+        {
+          "start": 801.867,
+          "end": 802.867,
+          "type": "staging",
+          "speaker": "",
+          "text": "[They look up. Neither of them is perturbed.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 802.867,
+          "end": 812.423,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "(blandly) Has something happened to annoy you? (Jimmy shakes the clothes at him in an outraged gesture.) Oh, my new costume. Thank you so much!",
+          "direction": "bland, oblivious",
+          "emotion": "calm"
+        },
+        {
+          "start": 812.423,
+          "end": 813.423,
+          "type": "staging",
+          "speaker": "",
+          "text": "[He takes the clothes from Jimmy, and examines them with interest.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 813.423,
+          "end": 833.637,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(bitterly, to Annabelle) I suppose I've no right to complain. You can make love to anybody you like. In fact, now that I come to think of it, I predicted this very thing. I said you'd fall in love with the next man you met. So it's off with the old love, and--",
+          "direction": "bitter, resentful",
+          "emotion": "sadness"
+        },
+        {
+          "start": 833.887,
+          "end": 836.192,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(calmly) I have never been in love before.",
+          "direction": "steady, matter-of-fact",
+          "emotion": "calm"
+        },
+        {
+          "start": 836.442,
+          "end": 854.04,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "The fickleness of women is notorious. It is exceeded only by their mendacity. But Angels have up to this time stood in good repute. Your conduct, sir, is scandalous. I am amazed at you.",
+          "direction": "scathing, indignant",
+          "emotion": "anger"
+        },
+        {
+          "start": 854.29,
+          "end": 874.641,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "It may be scandalous, but it should not amaze you. It has happened too often before. I could quote you many texts from learned theological works. \"And the sons of God looked at the daughters of men and saw that they were fair.\" But even if it were as unusual as you imagine, that would not deter me.",
+          "direction": "scholarly, serene",
+          "emotion": "calm"
+        },
+        {
+          "start": 874.891,
+          "end": 897.776,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "You are an unscrupulous wretch. If these are the manners of Heaven, I am glad it is so far away, and means of communication so difficult. A few more of you would corrupt the morals of five continents. You are utterly depraved--Here! what are you doing?",
+          "direction": "outraged, frantic",
+          "emotion": "anger"
+        },
+        {
+          "start": 898.026,
+          "end": 904.831,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "I am taking off my robes, so as to put on my new clothes.",
+          "direction": "matter-of-fact",
+          "emotion": "calm"
+        },
+        {
+          "start": 905.081,
+          "end": 910.796,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Spare the common decencies at least. Go in the other room.",
+          "direction": "stern, commanding",
+          "emotion": "anger"
+        },
+        {
+          "start": 911.046,
+          "end": 917.914,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "Certainly, if that is the custom here.",
+          "direction": "polite, inquisitive",
+          "emotion": "calm"
+        },
+        {
+          "start": 917.914,
+          "end": 918.914,
+          "type": "staging",
+          "speaker": "",
+          "text": "With the clothes over his arm, he goes into the bedroom.",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 918.914,
+          "end": 921.134,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(sternly, to Annabelle) And now tell me, what do you mean by this?",
+          "direction": "stern, demanding",
+          "emotion": "anger"
+        },
+        {
+          "start": 921.384,
+          "end": 923.279,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(simply) --We are in love.",
+          "direction": "simple, direct",
+          "emotion": "calm"
+        },
+        {
+          "start": 923.529,
+          "end": 927.823,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Do you mean to say you would throw me over for that fellow?",
+          "direction": "bitter, incredulous",
+          "emotion": "anger"
+        },
+        {
+          "start": 928.073,
+          "end": 929.215,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "Why not?",
+          "direction": "simple, direct",
+          "emotion": "calm"
+        },
+        {
+          "start": 929.465,
+          "end": 936.097,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "What good is he? All he can do is sing hymns. In three months he'll be a tramp.",
+          "direction": "scornful, mocking",
+          "emotion": "anger"
+        },
+        {
+          "start": 936.347,
+          "end": 940.765,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "I don't care. And he won't be a tramp. I'll look after him.",
+          "direction": "determined, protective",
+          "emotion": "joy"
+        },
+        {
+          "start": 941.015,
+          "end": 954.447,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(sneeringly) The maternal instinct! Well, take care of him if you like. But of course you know that in six weeks he'll fall in love with somebody else?",
+          "direction": "sneering, mocking",
+          "emotion": "anger"
+        },
+        {
+          "start": 954.697,
+          "end": 959.55,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "No he won't. I'm sure that I am the only girl in the world to him.",
+          "direction": "sincere, devoted",
+          "emotion": "joy"
+        },
+        {
+          "start": 959.8,
+          "end": 977.706,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Of course you're the only girl in the world to him--now. You're the only one he's ever seen. But wait till he sees the others! Six weeks? On second thought I make it three days. Immortal love! (He laughs.)",
+          "direction": "manic, laughing",
+          "emotion": "joy"
+        },
+        {
+          "start": 977.956,
+          "end": 989.605,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "What difference does it make? You don't understand. Whether it lasts a day or a year, while it lasts it will be immortal.",
+          "direction": "philosophical, steady",
+          "emotion": "calm"
+        },
+        {
+          "start": 989.605,
+          "end": 990.605,
+          "type": "staging",
+          "speaker": "",
+          "text": "[The Angel enters, dressed in Jimmy's old clothes, and carrying his wings in his hands. He seems exhilarated.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 990.605,
+          "end": 994.4,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "How do I look?",
+          "direction": "exhilarated, eager",
+          "emotion": "joy"
+        },
+        {
+          "start": 994.65,
+          "end": 1000.215,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "It is customary to wear one's tie tucked inside the vest.",
+          "direction": "didactic, steady",
+          "emotion": "calm"
+        },
+        {
+          "start": 1000.465,
+          "end": 1018.813,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "(flinging the ends of the gorgeous necktie over his shoulder) No! Though I have become a man, I do not without some regret put on the dull garb of mortality. I would not have my form lose all its original brightness. Even so it is the excess of glory obscured.",
+          "direction": "grand, nostalgic",
+          "emotion": "joy"
+        },
+        {
+          "start": 1019.063,
+          "end": 1021.342,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "(coming over to him) You are quite right, darling.",
+          "direction": "sweet, agreeing",
+          "emotion": "joy"
+        },
+        {
+          "start": 1021.342,
+          "end": 1022.342,
+          "type": "staging",
+          "speaker": "",
+          "text": "[She tucks the tie inside his vest.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1022.342,
+          "end": 1035.764,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "Thank you, beloved.--And now these wings! Take them, and burn them with your own sweet hands, so that I can never leave you, even if I would.",
+          "direction": "passionate, desperate",
+          "emotion": "joy"
+        },
+        {
+          "start": 1036.014,
+          "end": 1060.369,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "No! I would rather put them away for you in a closet, so that you can go and look at them any time you want to, and see that you have the means to freedom ready to your hand. I shall never hold you against your will. I do not want to burn your wings. I really don't! But if you insist--!",
+          "direction": "anxious, protective",
+          "emotion": "fear"
+        },
+        {
+          "start": 1060.369,
+          "end": 1061.369,
+          "type": "staging",
+          "speaker": "",
+          "text": "[She takes the wings, and approaches the grate.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1061.369,
+          "end": 1116.45,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(to the Angel) Don't let her do it! Fool! You don't know what you are doing. Listen to me! You think that she is wonderful-- superior--divine. It is only natural. There are moments when I have thought so myself. But I know why I thought so, and you have yet to learn. Keep your wings, my friend, against the day of your awakening-- the day when the glamour of sex has vanished, and you see in her, as you will see, an inferior being, with a weak body, a stunted mind, devoid of creative power, almost devoid of imagination, utterly lacking in critical capacity--a being who does not know how to work, nor how to talk, nor even how to play!",
+          "direction": "harsh, clinical",
+          "emotion": "anger"
+        },
+        {
+          "start": 1116.45,
+          "end": 1117.45,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Annabelle, dropping the wings on the hearth, stares at him, in speechless anger.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1117.45,
+          "end": 1133.542,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "Sir! Do you refer in these vulgar and insulting terms to the companion of my soul, the desire of my heart, the perfect lover whose lips have kindled my dull senses to ecstasy?",
+          "direction": "offended, majestic",
+          "emotion": "anger"
+        },
+        {
+          "start": 1133.792,
+          "end": 1150.536,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "I do. Remember that I know her better than you do, young man. Take my advice and leave her alone. Even now it is not too late! Save yourself from this folly while there is still time!",
+          "direction": "stern, warning",
+          "emotion": "anger"
+        },
+        {
+          "start": 1150.786,
+          "end": 1153.102,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "Never!",
+          "direction": "fierce, absolute",
+          "emotion": "anger"
+        },
+        {
+          "start": 1153.352,
+          "end": 1158.843,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "Then take these tickets--and I hope that I never see either of you again!",
+          "direction": "bitter, final",
+          "emotion": "anger"
+        },
+        {
+          "start": 1158.843,
+          "end": 1159.843,
+          "type": "staging",
+          "speaker": "",
+          "text": "[He holds out the tickets. Annabelle, after a pause, steps forward and takes them.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1159.843,
+          "end": 1163.383,
+          "type": "dialogue",
+          "speaker": "ANNABELLE",
+          "text": "That is really sweet of you, Jimmy!",
+          "direction": "sweet, sincere",
+          "emotion": "joy"
+        },
+        {
+          "start": 1163.383,
+          "end": 1164.383,
+          "type": "staging",
+          "speaker": "",
+          "text": "[The blast of an auto-horn is heard outside.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1164.383,
+          "end": 1167.909,
+          "type": "dialogue",
+          "speaker": "JIMMY",
+          "text": "(bitterly) And there's my taxi. Take that, too.",
+          "direction": "bitter, dismissive",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1168.159,
+          "end": 1171.214,
+          "type": "dialogue",
+          "speaker": "THE ANGEL",
+          "text": "Farewell!",
+          "direction": "serene, final",
+          "emotion": "calm"
+        },
+        {
+          "start": 1171.214,
+          "end": 1171.214,
+          "type": "staging",
+          "speaker": "",
+          "text": "[He opens the door. Annabelle, at his side, turns and blows Jimmy a kiss. Stonily, Jimmy watches them go out. Then he picks up his suitcase and goes, with an air of complete finality, into the other room. There is a moment's silence, and then the door opens softly, and the Angel looks in, enters surreptitiously, seizes up the wings, and with them safely clasped to his bosom, vanishes again through the door.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1171.214,
+          "end": 1171.214,
+          "type": "cue",
+          "speaker": "",
+          "text": "CURTAIN",
+          "direction": "",
+          "emotion": ""
+        }
+      ]
+    }
+  ]
+}

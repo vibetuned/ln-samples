@@ -1,0 +1,1972 @@
+{
+  "scenario_id": "trifles",
+  "title": "Trifles",
+  "total_duration_seconds": 1533.913,
+  "intra_silence": 0.25,
+  "staging_pause": 1.0,
+  "inter_scene_silence": 0.75,
+  "lead_in_silence": 0.35,
+  "scenes": [
+    {
+      "scene_id": "01",
+      "title": "SCENE 1",
+      "start": 0.0,
+      "end": 1533.913,
+      "entries": [
+        {
+          "start": 0.0,
+          "end": 0.0,
+          "type": "staging",
+          "speaker": "",
+          "text": "[The kitchen in the now abandoned farmhouse of JOHN WRIGHT, a gloomy kitchen, and left without having been put in order—unwashed pans under the sink, a loaf of bread outside the bread-box, a dish-towel on the table—other signs of incompleted work. At the rear the outer door opens and the SHERIFF comes in followed by the COUNTY ATTORNEY and HALE. The SHERIFF and HALE are men in middle life, the COUNTY ATTORNEY is a young man; all are much bundled up and go at once to the stove. They are followed by the two women—the SHERIFF's wife first; she is a slight wiry woman, a thin nervous face. MRS HALE is larger and would ordinarily be called more comfortable looking, but she is disturbed now and looks fearfully about as she enters. The women have come in slowly, and stand close together near the door.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 0.0,
+          "end": 6.602,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "(rubbing his hands) This feels good. Come up to the fire, ladies.",
+          "direction": "inviting, warm",
+          "emotion": "joy"
+        },
+        {
+          "start": 6.852,
+          "end": 9.834,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "(after taking a step forward) I'm not—cold.",
+          "direction": "hesitant, defensive",
+          "emotion": "fear"
+        },
+        {
+          "start": 10.084,
+          "end": 18.944,
+          "type": "dialogue",
+          "speaker": "SHERIFF",
+          "text": "(unbuttoning his overcoat and stepping away from the stove as if to mark the beginning of official business) Now, Mr Hale, before we move things about, you explain to Mr Henderson just what you saw when you came here yesterday morning.",
+          "direction": "authoritative, formal",
+          "emotion": "calm"
+        },
+        {
+          "start": 19.194,
+          "end": 25.7,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "By the way, has anything been moved? Are things just as you left them yesterday?",
+          "direction": "probing, inquisitive",
+          "emotion": "calm"
+        },
+        {
+          "start": 25.95,
+          "end": 46.629,
+          "type": "dialogue",
+          "speaker": "SHERIFF",
+          "text": "(looking about) It's just the same. When it dropped below zero last night I thought I'd better send Frank out this morning to make a fire for us—no use getting pneumonia with a big case on, but I told him not to touch anything except the stove—and you know Frank.",
+          "direction": "matter-of-fact, rambling",
+          "emotion": "calm"
+        },
+        {
+          "start": 46.879,
+          "end": 52.898,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "Somebody should have been left here yesterday.",
+          "direction": "analytical, dry",
+          "emotion": "calm"
+        },
+        {
+          "start": 53.148,
+          "end": 69.432,
+          "type": "dialogue",
+          "speaker": "SHERIFF",
+          "text": "Oh—yesterday. When I had to send Frank to Morris Center for that man who went crazy—I want you to know I had my hands full yesterday. I knew you could get back from Omaha by today and as long as I went over everything here myself—",
+          "direction": "defensive, slightly agitated",
+          "emotion": "anger"
+        },
+        {
+          "start": 69.682,
+          "end": 75.316,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "Well, Mr Hale, tell just what happened when you came here yesterday morning.",
+          "direction": "impatient, direct",
+          "emotion": "calm"
+        },
+        {
+          "start": 75.566,
+          "end": 124.027,
+          "type": "dialogue",
+          "speaker": "HALE",
+          "text": "Harry and I had started to town with a load of potatoes. We came along the road from my place and as I got here I said, I'm going to see if I can't get John Wright to go in with me on a party telephone.' I spoke to Wright about it once before and he put me off, saying folks talked too much anyway, and all he asked was peace and quiet—I guess you know about how much he talked himself; but I thought maybe if I went to the house and talked about it before his wife, though I said to Harry that I didn't know as what his wife wanted made much difference to John—",
+          "direction": "slow, narrative",
+          "emotion": "calm"
+        },
+        {
+          "start": 124.277,
+          "end": 135.858,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "Let's talk about that later, Mr Hale. I do want to talk about that, but tell now just what happened when you got to the house.",
+          "direction": "cutting, focused",
+          "emotion": "calm"
+        },
+        {
+          "start": 136.108,
+          "end": 160.338,
+          "type": "dialogue",
+          "speaker": "HALE",
+          "text": "I didn't hear or see anything; I knocked at the door, and still it was all quiet inside. I knew they must be up, it was past eight o'clock. So I knocked again, and I thought I heard somebody say, 'Come in.' I wasn't sure, I'm not sure yet, but I opened the door—this door",
+          "direction": "whispered, tense",
+          "emotion": "fear"
+        },
+        {
+          "start": 160.338,
+          "end": 161.338,
+          "type": "staging",
+          "speaker": "",
+          "text": "(indicating the door by which the two women are still standing)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 161.338,
+          "end": 165.883,
+          "type": "dialogue",
+          "speaker": "HALE",
+          "text": "and there in that rocker—",
+          "direction": "breathless, sudden",
+          "emotion": "fear"
+        },
+        {
+          "start": 165.883,
+          "end": 166.883,
+          "type": "staging",
+          "speaker": "",
+          "text": "(pointing to it)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 166.883,
+          "end": 169.791,
+          "type": "dialogue",
+          "speaker": "HALE",
+          "text": "sat Mrs Wright.",
+          "direction": "hushed, heavy",
+          "emotion": "fear"
+        },
+        {
+          "start": 169.791,
+          "end": 170.791,
+          "type": "staging",
+          "speaker": "",
+          "text": "[They all look at the rocker.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 170.791,
+          "end": 173.268,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "What—was she doing?",
+          "direction": "sharp, confused",
+          "emotion": "surprise"
+        },
+        {
+          "start": 173.518,
+          "end": 182.592,
+          "type": "dialogue",
+          "speaker": "HALE",
+          "text": "She was rockin' back and forth. She had her apron in her hand and was kind of—pleating it.",
+          "direction": "slow, descriptive",
+          "emotion": "calm"
+        },
+        {
+          "start": 182.842,
+          "end": 187.357,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "And how did she—look?",
+          "direction": "curious, pressing",
+          "emotion": "surprise"
+        },
+        {
+          "start": 187.607,
+          "end": 192.152,
+          "type": "dialogue",
+          "speaker": "HALE",
+          "text": "Well, she looked queer.",
+          "direction": "uncertain, uneasy",
+          "emotion": "fear"
+        },
+        {
+          "start": 192.402,
+          "end": 196.51,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "How do you mean—queer?",
+          "direction": "demanding, sharp",
+          "emotion": "surprise"
+        },
+        {
+          "start": 196.76,
+          "end": 204.817,
+          "type": "dialogue",
+          "speaker": "HALE",
+          "text": "Well, as if she didn't know what she was going to do next. And kind of done up.",
+          "direction": "confused, dazed",
+          "emotion": "fear"
+        },
+        {
+          "start": 205.067,
+          "end": 207.647,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "How did she seem to feel about your coming?",
+          "direction": "analytical, probing",
+          "emotion": "calm"
+        },
+        {
+          "start": 207.897,
+          "end": 289.492,
+          "type": "dialogue",
+          "speaker": "HALE",
+          "text": "Why, I don't think she minded—one way or other. She didn't pay much attention. I said, 'How do, Mrs Wright it's cold, ain't it?' And she said, 'Is it?'—and went on kind of pleating at her apron. Well, I was surprised; she didn't ask me to come up to the stove, or to set down, but just sat there, not even looking at me, so I said, 'I want to see John.' And then she—laughed. I guess you would call it a laugh. I thought of Harry and the team outside, so I said a little sharp: 'Can't I see John?' 'No', she says, kind o' dull like. 'Ain't he home?' says I. 'Yes', says she, 'he's home'. 'Then why can't I see him?' I asked her, out of patience. ''Cause he's dead', says she. 'Dead?' says I. She just nodded her head, not getting a bit excited, but rockin' back and forth. 'Why—where is he?' says I, not knowing what to say. She just pointed upstairs—like that",
+          "direction": "recounting, bewildered",
+          "emotion": "fear"
+        },
+        {
+          "start": 289.492,
+          "end": 290.492,
+          "type": "staging",
+          "speaker": "",
+          "text": "(himself pointing to the room above)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 290.492,
+          "end": 317.325,
+          "type": "dialogue",
+          "speaker": "HALE",
+          "text": "I got up, with the idea of going up there. I walked from there to here—then I says, 'Why, what did he die of?' 'He died of a rope round his neck', says she, and just went on pleatin' at her apron. Well, I went out and called Harry. I thought I might—need help. We went upstairs and there he was lyin'—",
+          "direction": "shaken, descriptive",
+          "emotion": "fear"
+        },
+        {
+          "start": 317.575,
+          "end": 328.438,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "I think I'd rather have you go into that upstairs, where you can point it all out. Just go on now with the rest of the story.",
+          "direction": "dismissive, impatient",
+          "emotion": "calm"
+        },
+        {
+          "start": 328.688,
+          "end": 337.573,
+          "type": "dialogue",
+          "speaker": "HALE",
+          "text": "Well, my first thought was to get that rope off. It looked ...",
+          "direction": "stuttering, horrified",
+          "emotion": "fear"
+        },
+        {
+          "start": 337.573,
+          "end": 338.573,
+          "type": "staging",
+          "speaker": "",
+          "text": "(stops, his face twitches)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 338.573,
+          "end": 423.459,
+          "type": "dialogue",
+          "speaker": "HALE",
+          "text": "... but Harry, he went up to him, and he said, 'No, he's dead all right, and we'd better not touch anything.' So we went back down stairs. She was still sitting that same way. 'Has anybody been notified?' I asked. 'No', says she unconcerned. 'Who did this, Mrs Wright?' said Harry. He said it business-like—and she stopped pleatin' of her apron. 'I don't know', she says. 'You don't know?' says Harry. 'No', says she. 'Weren't you sleepin' in the bed with him?' says Harry. 'Yes', says she, 'but I was on the inside'. 'Somebody slipped a rope round his neck and strangled him and you didn't wake up?' says Harry. 'I didn't wake up', she said after him. We must 'a looked as if we didn't see how that could be, for after a minute she said, 'I sleep sound'. Harry was going to ask her more questions but I said maybe we ought to let her tell her story first to the coroner, or the sheriff, so Harry went fast as he could to Rivers' place, where there's a telephone.",
+          "direction": "rapid, breathless",
+          "emotion": "fear"
+        },
+        {
+          "start": 423.709,
+          "end": 430.119,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "And what did Mrs Wright do when she knew that you had gone for the coroner?",
+          "direction": "clinical, steady",
+          "emotion": "calm"
+        },
+        {
+          "start": 430.369,
+          "end": 435.911,
+          "type": "dialogue",
+          "speaker": "HALE",
+          "text": "She moved from that chair to this one over here",
+          "direction": "slow, deliberate",
+          "emotion": "fear"
+        },
+        {
+          "start": 435.911,
+          "end": 436.911,
+          "type": "staging",
+          "speaker": "",
+          "text": "(pointing to a small chair in the corner)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 436.911,
+          "end": 461.639,
+          "type": "dialogue",
+          "speaker": "HALE",
+          "text": "and just sat there with her hands held together and looking down. I got a feeling that I ought to make some conversation, so I said I had come in to see if John wanted to put in a telephone, and at that she started to laugh, and then she stopped and looked at me—scared,",
+          "direction": "trembling, haunted",
+          "emotion": "fear"
+        },
+        {
+          "start": 461.639,
+          "end": 462.639,
+          "type": "staging",
+          "speaker": "",
+          "text": "(the COUNTY ATTORNEY, who has had his notebook out, makes a note)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 462.639,
+          "end": 477.245,
+          "type": "dialogue",
+          "speaker": "HALE",
+          "text": "I dunno, maybe it wasn't scared. I wouldn't like to say it was. Soon Harry got back, and then Dr Lloyd came, and you, Mr Peters, and so I guess that's all I know that you don't.",
+          "direction": "uncertain, trailing off",
+          "emotion": "fear"
+        },
+        {
+          "start": 477.495,
+          "end": 486.156,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "(looking around) I guess we'll go upstairs first—and then out to the barn and around there,",
+          "direction": "businesslike, moving",
+          "emotion": "calm"
+        },
+        {
+          "start": 486.156,
+          "end": 487.156,
+          "type": "staging",
+          "speaker": "",
+          "text": "(to the SHERIFF)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 487.156,
+          "end": 496.159,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "You're convinced that there was nothing important here—nothing that would point to any motive.",
+          "direction": "skeptical, dry",
+          "emotion": "calm"
+        },
+        {
+          "start": 496.409,
+          "end": 498.795,
+          "type": "dialogue",
+          "speaker": "SHERIFF",
+          "text": "Nothing here but kitchen things.",
+          "direction": "dismissive, flat",
+          "emotion": "calm"
+        },
+        {
+          "start": 498.795,
+          "end": 499.795,
+          "type": "staging",
+          "speaker": "",
+          "text": "[The women listen to the men's steps on the stairs, then look about the kitchen.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 499.795,
+          "end": 506.098,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "I'd hate to have men coming into my kitchen, snooping around and criticising.",
+          "direction": "hurt, defensive",
+          "emotion": "sadness"
+        },
+        {
+          "start": 506.098,
+          "end": 507.098,
+          "type": "staging",
+          "speaker": "",
+          "text": "[She arranges the pans under sink which the LAWYER had shoved out of place.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 507.098,
+          "end": 510.839,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "Of course it's no more than their duty.",
+          "direction": "submissive, dutiful",
+          "emotion": "calm"
+        },
+        {
+          "start": 511.089,
+          "end": 519.037,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "Duty's all right, but I guess that deputy sheriff that came out to make the fire might have got a little of this on.",
+          "direction": "sympathetic, soft",
+          "emotion": "sadness"
+        },
+        {
+          "start": 519.037,
+          "end": 520.037,
+          "type": "staging",
+          "speaker": "",
+          "text": "(gives the roller towel a pull)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 520.037,
+          "end": 529.185,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "Wish I'd thought of that sooner. Seems mean to talk about her for not having things slicked up when she had to come away in such a hurry.",
+          "direction": "regretful, tender",
+          "emotion": "sadness"
+        },
+        {
+          "start": 529.435,
+          "end": 533.418,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "(who has gone to a small table in the left rear corner of the room, and lifted one end of a towel that covers a pan) She had bread set.",
+          "direction": "hushed, observant",
+          "emotion": "sadness"
+        },
+        {
+          "start": 533.418,
+          "end": 534.418,
+          "type": "staging",
+          "speaker": "",
+          "text": "(Stands still.)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 534.418,
+          "end": 539.842,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "(eyes fixed on a loaf of bread beside the bread-box, which is on a low shelf at the other side of the room. Moves slowly toward it) She was going to put this in there,",
+          "direction": "reverent, slow",
+          "emotion": "sadness"
+        },
+        {
+          "start": 539.842,
+          "end": 540.842,
+          "type": "staging",
+          "speaker": "",
+          "text": "(picks up loaf, then abruptly drops it. In a manner of returning to familiar things)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 540.842,
+          "end": 545.243,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "It's a shame about her fruit. I wonder if it's all gone.",
+          "direction": "wistful, airy",
+          "emotion": "sadness"
+        },
+        {
+          "start": 545.243,
+          "end": 546.243,
+          "type": "staging",
+          "speaker": "",
+          "text": "(gets up on the chair and looks)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 546.243,
+          "end": 553.655,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "I think there's some here that's all right, Mrs Peters. Yes—here;",
+          "direction": "gentle, discovering",
+          "emotion": "sadness"
+        },
+        {
+          "start": 553.655,
+          "end": 554.655,
+          "type": "staging",
+          "speaker": "",
+          "text": "(holding it toward the window)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 554.655,
+          "end": 559.073,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "this is cherries, too.",
+          "direction": "soft, nostalgic",
+          "emotion": "sadness"
+        },
+        {
+          "start": 559.073,
+          "end": 560.073,
+          "type": "staging",
+          "speaker": "",
+          "text": "(looking again)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 560.073,
+          "end": 565.54,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "I declare I believe that's the only one.",
+          "direction": "sighing, resigned",
+          "emotion": "sadness"
+        },
+        {
+          "start": 565.54,
+          "end": 566.54,
+          "type": "staging",
+          "speaker": "",
+          "text": "(gets down, bottle in her hand. Goes to the sink and wipes it off on the outside)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 566.54,
+          "end": 578.749,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "She'll feel awful bad after all her hard work in the hot weather. I remember the afternoon I put up my cherries last summer.",
+          "direction": "tender, remembering",
+          "emotion": "sadness"
+        },
+        {
+          "start": 578.749,
+          "end": 579.749,
+          "type": "staging",
+          "speaker": "",
+          "text": "[She puts the bottle on the big kitchen table, center of the room. With a sigh, is about to sit down in the rocking-chair. Before she is seated realizes what chair it is; with a slow look at it, steps back. The chair which she has touched rocks back and forth.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 579.749,
+          "end": 586.613,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "Well, I must get those things from the front room closet,",
+          "direction": "distracted, practical",
+          "emotion": "calm"
+        },
+        {
+          "start": 586.613,
+          "end": 587.613,
+          "type": "staging",
+          "speaker": "",
+          "text": "(she goes to the door at the right, but after looking into the other room, steps back)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 587.613,
+          "end": 592.506,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "You coming with me, Mrs Hale? You could help me carry them.",
+          "direction": "helpful, hesitant",
+          "emotion": "calm"
+        },
+        {
+          "start": 592.506,
+          "end": 593.506,
+          "type": "staging",
+          "speaker": "",
+          "text": "[They go in the other room; reappear, MRS PETERS carrying a dress and skirt, MRS HALE following with a pair of shoes.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 593.506,
+          "end": 596.077,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "My, it's cold in there.",
+          "direction": "shivering, small",
+          "emotion": "fear"
+        },
+        {
+          "start": 596.077,
+          "end": 597.077,
+          "type": "staging",
+          "speaker": "",
+          "text": "[She puts the clothes on the big table, and hurries to the stove.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 597.077,
+          "end": 634.193,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "(examining the skirt) Wright was close. I think maybe that's why she kept so much to herself. She didn't even belong to the Ladies Aid. I suppose she felt she couldn't do her part, and then you don't enjoy things when you feel shabby. She used to wear pretty clothes and be lively, when she was Minnie Foster, one of the town girls singing in the choir. But that—oh, that was thirty years ago. This all you was to take in?",
+          "direction": "mournful, reflective",
+          "emotion": "sadness"
+        },
+        {
+          "start": 634.443,
+          "end": 660.417,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "She said she wanted an apron. Funny thing to want, for there isn't much to get you dirty in jail, goodness knows. But I suppose just to make her feel more natural. She said they was in the top drawer in this cupboard. Yes, here. And then her little shawl that always hung behind the door.",
+          "direction": "pitying, nostalgic",
+          "emotion": "sadness"
+        },
+        {
+          "start": 660.417,
+          "end": 661.417,
+          "type": "staging",
+          "speaker": "",
+          "text": "(opens stair door and looks)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 661.417,
+          "end": 665.242,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "Yes, here it is.",
+          "direction": "quiet, obedient",
+          "emotion": "calm"
+        },
+        {
+          "start": 665.242,
+          "end": 666.242,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Quickly shuts door leading upstairs.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 666.242,
+          "end": 669.549,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "(abruptly moving toward her) Mrs Peters?",
+          "direction": "sharp, urgent",
+          "emotion": "fear"
+        },
+        {
+          "start": 669.799,
+          "end": 671.488,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "Yes, Mrs Hale?",
+          "direction": "timid, startled",
+          "emotion": "fear"
+        },
+        {
+          "start": 671.738,
+          "end": 676.581,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "Do you think she did it?",
+          "direction": "heavy, weighted",
+          "emotion": "fear"
+        },
+        {
+          "start": 676.831,
+          "end": 680.838,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "(in a frightened voice) Oh, I don't know.",
+          "direction": "trembling, uncertain",
+          "emotion": "fear"
+        },
+        {
+          "start": 681.088,
+          "end": 690.659,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "Well, I don't think she did. Asking for an apron and her little shawl. Worrying about her fruit.",
+          "direction": "soft, reassuring",
+          "emotion": "sadness"
+        },
+        {
+          "start": 690.909,
+          "end": 702.326,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "(starts to speak, glances up, where footsteps are heard in the room above. In a low voice) Mr Peters says it looks bad for her. Mr Henderson is awful sarcastic in a speech and he'll make fun of her sayin' she didn't wake up.",
+          "direction": "whispered, terrified",
+          "emotion": "fear"
+        },
+        {
+          "start": 702.576,
+          "end": 709.123,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "Well, I guess John Wright didn't wake when they was slipping that rope under his neck.",
+          "direction": "grim, matter-of-fact",
+          "emotion": "sadness"
+        },
+        {
+          "start": 709.373,
+          "end": 722.375,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "No, it's strange. It must have been done awful crafty and still. They say it was such a—funny way to kill a man, rigging it all up like that.",
+          "direction": "hushed, uneasy",
+          "emotion": "fear"
+        },
+        {
+          "start": 722.625,
+          "end": 729.847,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "That's just what Mr Hale said. There was a gun in the house. He says that's what he can't understand.",
+          "direction": "recounting, somber",
+          "emotion": "sadness"
+        },
+        {
+          "start": 730.097,
+          "end": 741.297,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "Mr Henderson said coming out that what was needed for the case was a motive; something to show anger, or—sudden feeling.",
+          "direction": "anxious, analytical",
+          "emotion": "fear"
+        },
+        {
+          "start": 741.547,
+          "end": 745.926,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "(who is standing by the table) Well, I don't see any signs of anger around here,",
+          "direction": "quiet, searching",
+          "emotion": "sadness"
+        },
+        {
+          "start": 745.926,
+          "end": 746.926,
+          "type": "staging",
+          "speaker": "",
+          "text": "she puts her hand on the dish towel which lies on the table, stands looking down at table, one half of which is clean, the other half messy",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 746.926,
+          "end": 750.958,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "It's wiped to here,",
+          "direction": "slow, rhythmic",
+          "emotion": "sadness"
+        },
+        {
+          "start": 750.958,
+          "end": 751.958,
+          "type": "staging",
+          "speaker": "",
+          "text": "makes a move as if to finish work, then turns and looks at loaf of bread outside the breadbox. Drops towel. In that voice of coming back to familiar things.",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 751.958,
+          "end": 771.758,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "Wonder how they are finding things upstairs. I hope she had it a little more red-up up there. You know, it seems kind of sneaking. Locking her up in town and then coming out here and trying to get her own house to turn against her!",
+          "direction": "bitter, indignant",
+          "emotion": "anger"
+        },
+        {
+          "start": 772.008,
+          "end": 776.295,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "But Mrs Hale, the law is the law.",
+          "direction": "submissive, fearful",
+          "emotion": "fear"
+        },
+        {
+          "start": 776.545,
+          "end": 778.82,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "I s'pose 'tis,",
+          "direction": "resigned, heavy",
+          "emotion": "sadness"
+        },
+        {
+          "start": 778.82,
+          "end": 779.82,
+          "type": "staging",
+          "speaker": "",
+          "text": "unbuttoning her coat",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 779.82,
+          "end": 789.073,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "Better loosen up your things, Mrs Peters. You won't feel them when you go out.",
+          "direction": "tender, comforting",
+          "emotion": "sadness"
+        },
+        {
+          "start": 789.073,
+          "end": 790.073,
+          "type": "staging",
+          "speaker": "",
+          "text": "[MRS PETERS takes off her fur tippet, goes to hang it on hook at back of room, stands looking at the under part of the small corner table.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 790.073,
+          "end": 794.917,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "She was piecing a quilt.",
+          "direction": "hushed, observant",
+          "emotion": "sadness"
+        },
+        {
+          "start": 794.917,
+          "end": 795.917,
+          "type": "staging",
+          "speaker": "",
+          "text": "[She brings the large sewing basket and they look at the bright pieces.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 795.917,
+          "end": 806.008,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "It's log cabin pattern. Pretty, isn't it? I wonder if she was goin' to quilt it or just knot it?",
+          "direction": "wistful, curious",
+          "emotion": "sadness"
+        },
+        {
+          "start": 806.008,
+          "end": 807.008,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Footsteps have been heard coming down the stairs. The SHERIFF enters followed by HALE and the COUNTY ATTORNEY.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 807.008,
+          "end": 811.334,
+          "type": "dialogue",
+          "speaker": "SHERIFF",
+          "text": "They wonder if she was going to quilt it or just knot it!",
+          "direction": "mocking, booming",
+          "emotion": "joy"
+        },
+        {
+          "start": 811.334,
+          "end": 812.334,
+          "type": "staging",
+          "speaker": "",
+          "text": "[The men laugh, the women look abashed.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 812.334,
+          "end": 820.397,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "(rubbing his hands over the stove) Frank's fire didn't do much up there, did it? Well, let's go out to the barn and get that cleared up.",
+          "direction": "dismissive, brisk",
+          "emotion": "calm"
+        },
+        {
+          "start": 820.397,
+          "end": 821.397,
+          "type": "staging",
+          "speaker": "",
+          "text": "(The men go outside.)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 821.397,
+          "end": 833.279,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "(resentfully) I don't know as there's anything so strange, our takin' up our time with little things while we're waiting for them to get the evidence.",
+          "direction": "resentful, sharp",
+          "emotion": "anger"
+        },
+        {
+          "start": 833.279,
+          "end": 834.279,
+          "type": "staging",
+          "speaker": "",
+          "text": "she sits down at the big table smoothing out a block with decision",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 834.279,
+          "end": 842.333,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "I don't see as it's anything to laugh about.",
+          "direction": "stern, firm",
+          "emotion": "anger"
+        },
+        {
+          "start": 842.583,
+          "end": 850.459,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "(apologetically) Of course they've got awful important things on their minds.",
+          "direction": "apologetic, shrinking",
+          "emotion": "fear"
+        },
+        {
+          "start": 850.459,
+          "end": 851.459,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Pulls up a chair and joins MRS HALE at the table.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 851.459,
+          "end": 873.856,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "(examining another block) Mrs Peters, look at this one. Here, this is the one she was working on, and look at the sewing! All the rest of it has been so nice and even. And look at this! It's all over the place! Why, it looks as if she didn't know what she was about!",
+          "direction": "agitated, frantic",
+          "emotion": "fear"
+        },
+        {
+          "start": 873.856,
+          "end": 874.856,
+          "type": "staging",
+          "speaker": "",
+          "text": "[After she has said this they look at each other, then start to glance back at the door. After an instant MRS HALE has pulled at a knot and ripped the sewing.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 874.856,
+          "end": 878.305,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "Oh, what are you doing, Mrs Hale?",
+          "direction": "startled, high-pitched",
+          "emotion": "fear"
+        },
+        {
+          "start": 878.555,
+          "end": 884.536,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "(mildly) Just pulling out a stitch or two that's not sewed very good.",
+          "direction": "soothing, steady",
+          "emotion": "calm"
+        },
+        {
+          "start": 884.536,
+          "end": 885.536,
+          "type": "staging",
+          "speaker": "",
+          "text": "threading a needle",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 885.536,
+          "end": 891.444,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "Bad sewing always made me fidgety.",
+          "direction": "wistful, soft",
+          "emotion": "sadness"
+        },
+        {
+          "start": 891.694,
+          "end": 898.584,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "(nervously) I don't think we ought to touch things.",
+          "direction": "trembling, anxious",
+          "emotion": "fear"
+        },
+        {
+          "start": 898.834,
+          "end": 901.354,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "I'll just finish up this end.",
+          "direction": "determined, quiet",
+          "emotion": "sadness"
+        },
+        {
+          "start": 901.354,
+          "end": 902.354,
+          "type": "staging",
+          "speaker": "",
+          "text": "suddenly stopping and leaning forward",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 902.354,
+          "end": 905.661,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "Mrs Peters?",
+          "direction": "sudden, intense",
+          "emotion": "fear"
+        },
+        {
+          "start": 905.911,
+          "end": 907.6,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "Yes, Mrs Hale?",
+          "direction": "timid, startled",
+          "emotion": "fear"
+        },
+        {
+          "start": 907.85,
+          "end": 911.27,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "What do you suppose she was so nervous about?",
+          "direction": "heavy, searching",
+          "emotion": "fear"
+        },
+        {
+          "start": 911.52,
+          "end": 921.079,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "Oh—I don't know. I don't know as she was nervous. I sometimes sew awful queer when I'm just tired.",
+          "direction": "uncertain, rambling",
+          "emotion": "fear"
+        },
+        {
+          "start": 921.079,
+          "end": 922.079,
+          "type": "staging",
+          "speaker": "",
+          "text": "MRS HALE starts to say something, looks at MRS PETERS, then goes on sewing",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 922.079,
+          "end": 928.057,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "Well I must get these things wrapped up. They may be through sooner than we think,",
+          "direction": "anxious, hurried",
+          "emotion": "fear"
+        },
+        {
+          "start": 928.057,
+          "end": 929.057,
+          "type": "staging",
+          "speaker": "",
+          "text": "putting apron and other things together",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 929.057,
+          "end": 933.858,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "I wonder where I can find a piece of paper, and string.",
+          "direction": "fumbling, hesitant",
+          "emotion": "fear"
+        },
+        {
+          "start": 934.108,
+          "end": 939.014,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "In that cupboard, maybe.",
+          "direction": "soft, helpful",
+          "emotion": "sadness"
+        },
+        {
+          "start": 939.264,
+          "end": 943.303,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "(looking in cupboard) Why, here's a bird-cage,",
+          "direction": "startled, small",
+          "emotion": "fear"
+        },
+        {
+          "start": 943.303,
+          "end": 944.303,
+          "type": "staging",
+          "speaker": "",
+          "text": "holds it up",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 944.303,
+          "end": 946.673,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "Did she have a bird, Mrs Hale?",
+          "direction": "hushed, curious",
+          "emotion": "fear"
+        },
+        {
+          "start": 946.923,
+          "end": 964.404,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "Why, I don't know whether she did or not—I've not been here for so long. There was a man around last year selling canaries cheap, but I don't know as she took one; maybe she did. She used to sing real pretty herself.",
+          "direction": "nostalgic, airy",
+          "emotion": "sadness"
+        },
+        {
+          "start": 964.654,
+          "end": 976.628,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "(glancing around) Seems funny to think of a bird here. But she must have had one, or why would she have a cage? I wonder what happened to it.",
+          "direction": "anxious, wondering",
+          "emotion": "fear"
+        },
+        {
+          "start": 976.878,
+          "end": 981.765,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "I s'pose maybe the cat got it.",
+          "direction": "resigned, flat",
+          "emotion": "sadness"
+        },
+        {
+          "start": 982.015,
+          "end": 997.726,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "No, she didn't have a cat. She's got that feeling some people have about cats—being afraid of them. My cat got in her room and she was real upset and asked me to take it out.",
+          "direction": "recounting, distressed",
+          "emotion": "fear"
+        },
+        {
+          "start": 997.976,
+          "end": 1002.111,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "My sister Bessie was like that. Queer, ain't it?",
+          "direction": "wistful, soft",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1002.361,
+          "end": 1010.656,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "(examining the cage) Why, look at this door. It's broke. One hinge is pulled apart.",
+          "direction": "sharp, observant",
+          "emotion": "fear"
+        },
+        {
+          "start": 1010.906,
+          "end": 1014.475,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "(looking too) Looks as if someone must have been rough with it.",
+          "direction": "hushed, uneasy",
+          "emotion": "fear"
+        },
+        {
+          "start": 1014.725,
+          "end": 1017.133,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "Why, yes.",
+          "direction": "timid, brief",
+          "emotion": "fear"
+        },
+        {
+          "start": 1017.133,
+          "end": 1018.133,
+          "type": "staging",
+          "speaker": "",
+          "text": "[She brings the cage forward and puts it on the table.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1018.133,
+          "end": 1025.443,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "I wish if they're going to find any evidence they'd be about it. I don't like this place.",
+          "direction": "anxious, heavy",
+          "emotion": "fear"
+        },
+        {
+          "start": 1025.693,
+          "end": 1034.631,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "But I'm awful glad you came with me, Mrs Hale. It would be lonesome for me sitting here alone.",
+          "direction": "tender, desperate",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1034.881,
+          "end": 1038.851,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "It would, wouldn't it?",
+          "direction": "heavy, lingering",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1038.851,
+          "end": 1039.851,
+          "type": "staging",
+          "speaker": "",
+          "text": "dropping her sewing",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1039.851,
+          "end": 1048.861,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "But I tell you what I do wish, Mrs Peters. I wish I had come over sometimes when she was here. I—",
+          "direction": "wistful, yearning",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1048.861,
+          "end": 1049.861,
+          "type": "staging",
+          "speaker": "",
+          "text": "looking around the room",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1049.861,
+          "end": 1052.332,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "—wish I had.",
+          "direction": "broken, final",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1052.582,
+          "end": 1060.782,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "But of course you were awful busy, Mrs Hale—your house and your children.",
+          "direction": "reassuring, soft",
+          "emotion": "calm"
+        },
+        {
+          "start": 1061.032,
+          "end": 1090.187,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "I could've come. I stayed away because it weren't cheerful—and that's why I ought to have come. I—I've never liked this place. Maybe because it's down in a hollow and you don't see the road. I dunno what it is, but it's a lonesome place and always was. I wish I had come over to see Minnie Foster sometimes. I can see now—",
+          "direction": "melancholy, rambling",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1090.187,
+          "end": 1091.187,
+          "type": "staging",
+          "speaker": "",
+          "text": "shakes her head",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1091.187,
+          "end": 1102.46,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "Well, you mustn't reproach yourself, Mrs Hale. Somehow we just don't see how it is with other folks until—something comes up.",
+          "direction": "gentle, steady",
+          "emotion": "calm"
+        },
+        {
+          "start": 1102.71,
+          "end": 1118.565,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "Not having children makes less work—but it makes a quiet house, and Wright out to work all day, and no company when he did come in. Did you know John Wright, Mrs Peters?",
+          "direction": "heavy, reflective",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1118.815,
+          "end": 1126.16,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "Not to know him; I've seen him in town. They say he was a good man.",
+          "direction": "matter-of-fact, soft",
+          "emotion": "calm"
+        },
+        {
+          "start": 1126.41,
+          "end": 1141.414,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "Yes—good; he didn't drink, and kept his word as well as most, I guess, and paid his debts. But he was a hard man, Mrs Peters. Just to pass the time of day with him—",
+          "direction": "somber, shivering",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1141.414,
+          "end": 1142.414,
+          "type": "staging",
+          "speaker": "",
+          "text": "shivers",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1142.414,
+          "end": 1148.862,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "Like a raw wind that gets to the bone,",
+          "direction": "chilled, breathless",
+          "emotion": "fear"
+        },
+        {
+          "start": 1148.862,
+          "end": 1149.862,
+          "type": "staging",
+          "speaker": "",
+          "text": "pauses, her eye falling on the cage",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1149.862,
+          "end": 1157.889,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "I should think she would 'a wanted a bird. But what do you suppose went with it?",
+          "direction": "wistful, searching",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1158.139,
+          "end": 1162.291,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "I don't know, unless it got sick and died.",
+          "direction": "flat, resigned",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1162.291,
+          "end": 1163.291,
+          "type": "staging",
+          "speaker": "",
+          "text": "[She reaches over and swings the broken door, swings it again, both women watch it.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1163.291,
+          "end": 1165.888,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "You weren't raised round here, were you?",
+          "direction": "soft, inquisitive",
+          "emotion": "calm"
+        },
+        {
+          "start": 1165.888,
+          "end": 1166.888,
+          "type": "staging",
+          "speaker": "",
+          "text": "MRS PETERS shakes her head",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1166.888,
+          "end": 1170.843,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "You didn't know—her?",
+          "direction": "hushed, searching",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1171.093,
+          "end": 1174.961,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "Not till they brought her yesterday.",
+          "direction": "timid, brief",
+          "emotion": "fear"
+        },
+        {
+          "start": 1175.211,
+          "end": 1187.969,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "She—come to think of it, she was kind of like a bird herself—real sweet and pretty, but kind of timid and—fluttery. How—she—did—change.",
+          "direction": "tender, fluttering",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1187.969,
+          "end": 1188.969,
+          "type": "staging",
+          "speaker": "",
+          "text": "silence; then as if struck by a happy thought and relieved to get back to everyday things",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1188.969,
+          "end": 1198.504,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "Tell you what, Mrs Peters, why don't you take the quilt in with you? It might take up her mind.",
+          "direction": "gentle, comforting",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1198.754,
+          "end": 1215.776,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "Why, I think that's a real nice idea, Mrs Hale. There couldn't possibly be any objection to it, could there? Now, just what would I take? I wonder if her patches are in here—and her things.",
+          "direction": "soft, hesitant",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1215.776,
+          "end": 1216.776,
+          "type": "staging",
+          "speaker": "",
+          "text": "[They look in the sewing basket.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1216.776,
+          "end": 1225.34,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "She liked the bird. She was going to bury it in that pretty box.",
+          "direction": "wistful, soft",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1225.59,
+          "end": 1235.768,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "(in a whisper) When I was a girl—my kitten—there was a boy took a hatchet, and before my eyes—and before I could get there—",
+          "direction": "whispered, traumatized",
+          "emotion": "fear"
+        },
+        {
+          "start": 1235.768,
+          "end": 1236.768,
+          "type": "staging",
+          "speaker": "",
+          "text": "(covers her face an instant)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1236.768,
+          "end": 1242.077,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "If they hadn't held me back I would have—",
+          "direction": "trembling, faltering",
+          "emotion": "fear"
+        },
+        {
+          "start": 1242.077,
+          "end": 1243.077,
+          "type": "staging",
+          "speaker": "",
+          "text": "(catches herself, looks upstairs where steps are heard, falters weakly)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1243.077,
+          "end": 1244.037,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "—hurt him.",
+          "direction": "hushed, intense",
+          "emotion": "fear"
+        },
+        {
+          "start": 1244.287,
+          "end": 1251.106,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "(with a slow look around her) I wonder how it would seem never to have had any children around,",
+          "direction": "heavy, searching",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1251.106,
+          "end": 1252.106,
+          "type": "staging",
+          "speaker": "",
+          "text": "(pause)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1252.106,
+          "end": 1261.732,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "No, Wright wouldn't like the bird—a thing that sang. She used to sing. He killed that, too.",
+          "direction": "grim, somber",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1261.982,
+          "end": 1268.239,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "(moving uneasily) We don't know who killed the bird.",
+          "direction": "anxious, uneasy",
+          "emotion": "fear"
+        },
+        {
+          "start": 1268.489,
+          "end": 1270.876,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "I knew John Wright.",
+          "direction": "heavy, certain",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1271.126,
+          "end": 1284.698,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "It was an awful thing was done in this house that night, Mrs Hale. Killing a man while he slept, slipping a rope around his neck that choked the life out of him.",
+          "direction": "horrified, breathless",
+          "emotion": "fear"
+        },
+        {
+          "start": 1284.948,
+          "end": 1291.54,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "His neck. Choked the life out of him.",
+          "direction": "hushed, visceral",
+          "emotion": "fear"
+        },
+        {
+          "start": 1291.54,
+          "end": 1292.54,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Her hand goes out and rests on the bird-cage.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1292.54,
+          "end": 1296.371,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "(with rising voice) We don't know who killed him. We don't know.",
+          "direction": "rising, panicked",
+          "emotion": "fear"
+        },
+        {
+          "start": 1296.621,
+          "end": 1308.175,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "(her own feeling not interrupted) If there'd been years and years of nothing, then a bird to sing to you, it would be awful—still, after the bird was still.",
+          "direction": "heavy, lingering",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1308.425,
+          "end": 1320.774,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "(something within her speaking) I know what stillness is. When we homesteaded in Dakota, and my first baby died—after he was two years old, and me with no other then—",
+          "direction": "broken, weeping",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1321.024,
+          "end": 1329.05,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "(moving) How soon do you suppose they'll be through, looking for the evidence?",
+          "direction": "anxious, hurried",
+          "emotion": "fear"
+        },
+        {
+          "start": 1329.3,
+          "end": 1332.18,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "I know what stillness is.",
+          "direction": "hushed, heavy",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1332.18,
+          "end": 1333.18,
+          "type": "staging",
+          "speaker": "",
+          "text": "(pulling herself back)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1333.18,
+          "end": 1337.087,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "The law has got to punish crime, Mrs Hale.",
+          "direction": "trembling, dutiful",
+          "emotion": "fear"
+        },
+        {
+          "start": 1337.337,
+          "end": 1348.495,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "(not as if answering that) I wish you'd seen Minnie Foster when she wore a white dress with blue ribbons and stood up there in the choir and sang.",
+          "direction": "wistful, airy",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1348.495,
+          "end": 1349.495,
+          "type": "staging",
+          "speaker": "",
+          "text": "(a look around the room)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1349.495,
+          "end": 1359.293,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "Oh, I wish I'd come over here once in a while! That was a crime! That was a crime! Who's going to punish that?",
+          "direction": "crying, indignant",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1359.543,
+          "end": 1362.556,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "(looking upstairs) We mustn't—take on.",
+          "direction": "hushed, fearful",
+          "emotion": "fear"
+        },
+        {
+          "start": 1362.806,
+          "end": 1384.0,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "I might have known she needed help! I know how things can be—for women. I tell you, it's queer, Mrs Peters. We live close together and we live far apart. We all go through the same things—it's all just a different kind of the same thing,",
+          "direction": "tender, heavy",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1384.0,
+          "end": 1385.0,
+          "type": "staging",
+          "speaker": "",
+          "text": "(brushes her eyes, noticing the bottle of fruit, reaches out for it)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1385.0,
+          "end": 1402.182,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "If I was you, I wouldn't tell her her fruit was gone. Tell her it ain't. Tell her it's all right. Take this in to prove it to her. She—she may never know whether it was broke or not.",
+          "direction": "gentle, protective",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1402.432,
+          "end": 1422.314,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "(takes the bottle, looks about for something to wrap it in; takes petticoat from the clothes brought from the other room, very nervously begins winding this around the bottle. In a false voice) My, it's a good thing the men couldn't hear us. Wouldn't they just laugh! Getting all stirred up over a little thing like a—dead canary. As if that could have anything to do with—with—wouldn't they laugh!",
+          "direction": "false, high-pitched",
+          "emotion": "fear"
+        },
+        {
+          "start": 1422.314,
+          "end": 1423.314,
+          "type": "staging",
+          "speaker": "",
+          "text": "[The men are heard coming down stairs.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1423.314,
+          "end": 1429.483,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "(under her breath) Maybe they would—maybe they wouldn't.",
+          "direction": "whispered, uncertain",
+          "emotion": "fear"
+        },
+        {
+          "start": 1429.733,
+          "end": 1452.684,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "No, Peters, it's all perfectly clear except a reason for doing it. But you know juries when it comes to women. If there was some definite thing. Something to show—something to make a story about—a thing that would connect up with this strange way of doing it—",
+          "direction": "analytical, dry",
+          "emotion": "calm"
+        },
+        {
+          "start": 1452.684,
+          "end": 1453.684,
+          "type": "staging",
+          "speaker": "",
+          "text": "[The women's eyes meet for an instant. Enter HALE from outer door.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1453.684,
+          "end": 1458.745,
+          "type": "dialogue",
+          "speaker": "HALE",
+          "text": "Well, I've got the team around. Pretty cold out there.",
+          "direction": "brisk, casual",
+          "emotion": "calm"
+        },
+        {
+          "start": 1458.995,
+          "end": 1461.492,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "I'm going to stay here a while by myself,",
+          "direction": "authoritative, dry",
+          "emotion": "calm"
+        },
+        {
+          "start": 1461.492,
+          "end": 1462.492,
+          "type": "staging",
+          "speaker": "",
+          "text": "(to the SHERIFF)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1462.492,
+          "end": 1473.848,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "You can send Frank out for me, can't you? I want to go over everything. I'm not satisfied that we can't do better.",
+          "direction": "impatient, firm",
+          "emotion": "calm"
+        },
+        {
+          "start": 1474.098,
+          "end": 1477.967,
+          "type": "dialogue",
+          "speaker": "SHERIFF",
+          "text": "Do you want to see what Mrs Peters is going to take in?",
+          "direction": "curious, casual",
+          "emotion": "calm"
+        },
+        {
+          "start": 1477.967,
+          "end": 1478.967,
+          "type": "staging",
+          "speaker": "",
+          "text": "[The LAWYER goes to the table, picks up the apron, laughs.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1478.967,
+          "end": 1486.377,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "Oh, I guess they're not very dangerous things the ladies have picked out.",
+          "direction": "mocking, light",
+          "emotion": "joy"
+        },
+        {
+          "start": 1486.377,
+          "end": 1487.377,
+          "type": "staging",
+          "speaker": "",
+          "text": "(Moves a few things about, disturbing the quilt pieces which cover the box. Steps back)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1487.377,
+          "end": 1500.246,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "No, Mrs Peters doesn't need supervising. For that matter, a sheriff's wife is married to the law. Ever think of it that way, Mrs Peters?",
+          "direction": "facetious, dry",
+          "emotion": "joy"
+        },
+        {
+          "start": 1500.496,
+          "end": 1503.892,
+          "type": "dialogue",
+          "speaker": "MRS PETERS",
+          "text": "Not—just that way.",
+          "direction": "timid, brief",
+          "emotion": "fear"
+        },
+        {
+          "start": 1504.142,
+          "end": 1505.871,
+          "type": "dialogue",
+          "speaker": "SHERIFF",
+          "text": "(chuckling) Married to the law.",
+          "direction": "chuckling, dry",
+          "emotion": "joy"
+        },
+        {
+          "start": 1505.871,
+          "end": 1506.871,
+          "type": "staging",
+          "speaker": "",
+          "text": "(moves toward the other room)",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1506.871,
+          "end": 1512.731,
+          "type": "dialogue",
+          "speaker": "SHERIFF",
+          "text": "I just want you to come in here a minute, George. We ought to take a look at these windows.",
+          "direction": "casual, brisk",
+          "emotion": "calm"
+        },
+        {
+          "start": 1512.981,
+          "end": 1515.642,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "(scoffingly) Oh, windows!",
+          "direction": "scoffing, sharp",
+          "emotion": "anger"
+        },
+        {
+          "start": 1515.892,
+          "end": 1517.749,
+          "type": "dialogue",
+          "speaker": "SHERIFF",
+          "text": "We'll be right out, Mr Hale.",
+          "direction": "matter-of-fact, dry",
+          "emotion": "calm"
+        },
+        {
+          "start": 1517.749,
+          "end": 1518.749,
+          "type": "staging",
+          "speaker": "",
+          "text": "[HALE goes outside. The SHERIFF follows the COUNTY ATTORNEY into the other room. Then MRS HALE rises, hands tight together, looking intensely at MRS PETERS, whose eyes make a slow turn, finally meeting MRS HALE's. A moment MRS HALE holds her, then her own eyes point the way to where the box is concealed. Suddenly MRS PETERS throws back quilt pieces and tries to put the box in the bag she is wearing. It is too big. She opens box, starts to take bird out, cannot touch it, goes to pieces, stands there helpless. Sound of a knob turning in the other room. MRS HALE snatches the box and puts it in the pocket of her big coat. Enter COUNTY ATTORNEY and SHERIFF.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1518.749,
+          "end": 1528.18,
+          "type": "dialogue",
+          "speaker": "COUNTY ATTORNEY",
+          "text": "(facetiously) Well, Henry, at least we found out that she was not going to quilt it. She was going to—what is it you call it, ladies?",
+          "direction": "facetious, mocking",
+          "emotion": "joy"
+        },
+        {
+          "start": 1528.43,
+          "end": 1533.913,
+          "type": "dialogue",
+          "speaker": "MRS HALE",
+          "text": "(her hand against her pocket) We call it—knot it, Mr Henderson.",
+          "direction": "hushed, intense",
+          "emotion": "fear"
+        },
+        {
+          "start": 1533.913,
+          "end": 1533.913,
+          "type": "cue",
+          "speaker": "",
+          "text": "CURTAIN",
+          "direction": "",
+          "emotion": ""
+        }
+      ]
+    }
+  ]
+}

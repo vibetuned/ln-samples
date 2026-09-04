@@ -1,0 +1,685 @@
+{
+  "scenario_id": "husbands",
+  "title": "A Matter of Husbands",
+  "total_duration_seconds": 657.215,
+  "intra_silence": 0.25,
+  "staging_pause": 1.0,
+  "inter_scene_silence": 0.75,
+  "lead_in_silence": 0.35,
+  "scenes": [
+    {
+      "scene_id": "01",
+      "title": "SCENE 1",
+      "start": 0.0,
+      "end": 657.215,
+      "entries": [
+        {
+          "start": 0.0,
+          "end": 0.0,
+          "type": "staging",
+          "speaker": "",
+          "text": "The scene is a drawing room, but a screen, a sofa and a chair will do, provided that the design and colorings are exotic and suggestive of the apartment of the famous Hungarian actress in which this dialogue takes place. The time is late afternoon, and when the curtain rises the Earnest Young Woman is discovered, poised nervously on the edge of a gilt chair. It is plain she has been sitting there a long time. For perhaps the fiftieth time she is studying the furnishings of the room and regarding the curtained door with a glance that would be impatient if it were not so palpably frightened. And now and then she licks her lips as if her mouth was dry. She is dressed in a very modest frock and wears her hat and furs. At last the Famous Actress enters through the curtained door at the right which leads to her boudoir.",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 0.0,
+          "end": 4.506,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "You wished to see me?",
+          "direction": "curious, slightly guarded",
+          "emotion": "calm"
+        },
+        {
+          "start": 4.756,
+          "end": 9.81,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "[She gulps emotionally] Yes.",
+          "direction": "trembling, barely audible",
+          "emotion": "fear"
+        },
+        {
+          "start": 10.06,
+          "end": 14.602,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "What can I do for you?",
+          "direction": "haughty, poised",
+          "emotion": "calm"
+        },
+        {
+          "start": 14.852,
+          "end": 23.142,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "[Extends her arms in a beseeching gesture] Give me back my husband!",
+          "direction": "desperate, pleading",
+          "emotion": "fear"
+        },
+        {
+          "start": 23.392,
+          "end": 25.54,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "Give you back your husband!",
+          "direction": "dry, incredulous",
+          "emotion": "surprise"
+        },
+        {
+          "start": 25.79,
+          "end": 26.631,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "Yes.",
+          "direction": "breathless, obedient",
+          "emotion": "fear"
+        },
+        {
+          "start": 26.631,
+          "end": 27.631,
+          "type": "staging",
+          "speaker": "",
+          "text": "[The FAMOUS ACTRESS only stares at her in speechless bewilderment.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 27.631,
+          "end": 43.634,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "You are wondering which one he is.... He is a blond man, not very tall, wears spectacles. He is a lawyer, your manager's lawyer. Alfred is his first name.",
+          "direction": "rapid, frantic detail",
+          "emotion": "fear"
+        },
+        {
+          "start": 43.884,
+          "end": 47.051,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "Oh! I have met him--yes.",
+          "direction": "nonchalant, breezy",
+          "emotion": "calm"
+        },
+        {
+          "start": 47.301,
+          "end": 53.063,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "I know you have. I implore you, give him back to me.",
+          "direction": "earnest, weeping",
+          "emotion": "fear"
+        },
+        {
+          "start": 53.063,
+          "end": 54.063,
+          "type": "staging",
+          "speaker": "",
+          "text": "[There is a long pause.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 54.063,
+          "end": 68.358,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "You mustn't mistake my silence for embarrassment. I am at a loss because--I don't quite see how I can give you back your husband when I haven't got him to give.",
+          "direction": "logical, slightly confused",
+          "emotion": "calm"
+        },
+        {
+          "start": 68.608,
+          "end": 74.674,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "You just admitted that you knew him.",
+          "direction": "sharp, accusatory",
+          "emotion": "fear"
+        },
+        {
+          "start": 74.924,
+          "end": 97.778,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "That scarcely implies that I have taken him from you. Of course I know him. He drew up my last contract. And it seems to me I have seen him once or twice since then--backstage. A rather nice-spoken, fair-haired man. Did you say he wore spectacles?",
+          "direction": "matter-of-fact, airy",
+          "emotion": "calm"
+        },
+        {
+          "start": 98.028,
+          "end": 98.869,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "Yes.",
+          "direction": "short, shaky",
+          "emotion": "fear"
+        },
+        {
+          "start": 99.119,
+          "end": 105.871,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "I don't remember him with spectacles.",
+          "direction": "thoughtful, dismissive",
+          "emotion": "calm"
+        },
+        {
+          "start": 106.121,
+          "end": 127.81,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "He probably took them off. He wanted to look his best to you. He is in love with you. He never takes them off when I'm around. He doesn't care how he looks when I'm around. He doesn't love me. I implore you, give him back to me!",
+          "direction": "hysterical, building intensity",
+          "emotion": "fear"
+        },
+        {
+          "start": 128.06,
+          "end": 140.434,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "If you weren't such a very foolish young woman I should be very angry with you. Wherever did you get the idea that I have taken your husband from you?",
+          "direction": "amused, patronizing",
+          "emotion": "calm"
+        },
+        {
+          "start": 140.684,
+          "end": 146.779,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "He sends you flowers all the time.",
+          "direction": "defensive, insistent",
+          "emotion": "fear"
+        },
+        {
+          "start": 147.029,
+          "end": 150.548,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "That's not true.",
+          "direction": "flat, certain",
+          "emotion": "calm"
+        },
+        {
+          "start": 150.798,
+          "end": 152.829,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "It is!",
+          "direction": "shouting, distressed",
+          "emotion": "fear"
+        },
+        {
+          "start": 153.079,
+          "end": 163.074,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "It isn't. He never sent me a flower in all his life. Did he tell you he did?",
+          "direction": "stern, questioning",
+          "emotion": "calm"
+        },
+        {
+          "start": 163.324,
+          "end": 172.587,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "No. I found out at the florist's. The flowers are sent to your dressing room twice a week and charged to him.",
+          "direction": "fast, revealing",
+          "emotion": "fear"
+        },
+        {
+          "start": 172.837,
+          "end": 175.593,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "That's a lie.",
+          "direction": "sharp, offended",
+          "emotion": "calm"
+        },
+        {
+          "start": 175.843,
+          "end": 182.491,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "Do you mean to say that I am lying?",
+          "direction": "hurt, trembling",
+          "emotion": "fear"
+        },
+        {
+          "start": 182.741,
+          "end": 187.685,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "I mean to say that someone is lying to you.",
+          "direction": "measured, clarifying",
+          "emotion": "calm"
+        },
+        {
+          "start": 187.935,
+          "end": 195.281,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "[Fumbles in her bag for a letter] And what about this letter?",
+          "direction": "hesitant, nervous",
+          "emotion": "fear"
+        },
+        {
+          "start": 195.531,
+          "end": 198.162,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "Letter?",
+          "direction": "curious, brief",
+          "emotion": "surprise"
+        },
+        {
+          "start": 198.412,
+          "end": 203.519,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "He wrote it to you. And he said--",
+          "direction": "whispered, shaky",
+          "emotion": "fear"
+        },
+        {
+          "start": 203.769,
+          "end": 207.764,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "He wrote it to me? Let me see.",
+          "direction": "intrigued, demanding",
+          "emotion": "surprise"
+        },
+        {
+          "start": 208.014,
+          "end": 211.269,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "No. I'll read it to you.",
+          "direction": "soft, protective",
+          "emotion": "fear"
+        },
+        {
+          "start": 211.269,
+          "end": 212.269,
+          "type": "staging",
+          "speaker": "",
+          "text": "[She opens it and reads mournfully]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 212.269,
+          "end": 225.704,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "\"My darling, Shan't be able to call for you at the theater tonight. Urgent business. A thousand apologies. Ten thousand kisses. Alfred.\"",
+          "direction": "mournful, reading slowly",
+          "emotion": "sadness"
+        },
+        {
+          "start": 225.954,
+          "end": 228.258,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "Oh!",
+          "direction": "sharp intake",
+          "emotion": "surprise"
+        },
+        {
+          "start": 228.508,
+          "end": 241.773,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "I found it on his desk this morning. He probably intended to send it to the theater by messenger. But he forgot it. And I opened it.",
+          "direction": "sobbing, explanatory",
+          "emotion": "sadness"
+        },
+        {
+          "start": 241.773,
+          "end": 242.773,
+          "type": "staging",
+          "speaker": "",
+          "text": "[She weeps.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 242.773,
+          "end": 246.317,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "You mustn't cry.",
+          "direction": "soothing, maternal",
+          "emotion": "calm"
+        },
+        {
+          "start": 246.567,
+          "end": 320.446,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "[Sobbing] Why mustn't I? You steal my husband and I mustn't cry! Oh, I know how little it means to you. And how easy it is for you. One night you dress like a royal princess, and the next night you undress like a Greek goddess. You blacken your eyebrows and redden your lips and wax your lashes and paint your face. You have cosmetics and bright lights to make you seem beautiful. An author's lines to make you seem witty and wise. No wonder a poor, simple-minded lawyer falls in love with you. What chance have I against you in my cheap little frock, my own lips and eyebrows, my own unstudied ways? I don't know how to strut and pose and lure a man. I haven't got Mr. Shakespeare to write beautiful speeches for me. In reality you may be more stupid than I am, but I admit that when it comes to alluring men I am no match for you.",
+          "direction": "wailing, self-deprecating",
+          "emotion": "sadness"
+        },
+        {
+          "start": 320.696,
+          "end": 328.614,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "[Without anger, slowly, regards her appraisingly] This is a very interesting case.",
+          "direction": "analytical, slow",
+          "emotion": "calm"
+        },
+        {
+          "start": 328.864,
+          "end": 331.147,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "What is?",
+          "direction": "confused, small",
+          "emotion": "fear"
+        },
+        {
+          "start": 331.397,
+          "end": 332.483,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "Yours.",
+          "direction": "deliberate, weighty",
+          "emotion": "calm"
+        },
+        {
+          "start": 332.733,
+          "end": 337.316,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "Mine? What do you mean?",
+          "direction": "bewildered, high-pitched",
+          "emotion": "fear"
+        },
+        {
+          "start": 337.566,
+          "end": 352.001,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "I mean that I never received a flower, or a letter, or anything else from your husband. Tell me, haven't you and your husband been getting on rather badly of late?",
+          "direction": "probing, observant",
+          "emotion": "calm"
+        },
+        {
+          "start": 352.251,
+          "end": 355.351,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "Yes, of course.",
+          "direction": "heavy, resigned",
+          "emotion": "sadness"
+        },
+        {
+          "start": 355.601,
+          "end": 362.278,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "You used to be very affectionate to each other?",
+          "direction": "gentle, inquisitive",
+          "emotion": "calm"
+        },
+        {
+          "start": 362.528,
+          "end": 365.214,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "Why, yes.",
+          "direction": "longing, wistful",
+          "emotion": "sadness"
+        },
+        {
+          "start": 365.464,
+          "end": 369.333,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "And of late you have been quite cold?",
+          "direction": "clinical, steady",
+          "emotion": "calm"
+        },
+        {
+          "start": 369.583,
+          "end": 370.477,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "Yes.",
+          "direction": "hollow, flat",
+          "emotion": "sadness"
+        },
+        {
+          "start": 370.727,
+          "end": 391.754,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "Of course! A typical case.... My dear, if you knew how often we actresses meet this sort of thing! It is perfectly clear that your husband has been playing a little comedy to make you jealous, to revive your interest in him.",
+          "direction": "reassuring, authoritative",
+          "emotion": "calm"
+        },
+        {
+          "start": 392.004,
+          "end": 401.955,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "[Dumbfounded, staring] Do you really think that? Do you mean to say such a thing has happened to you before?",
+          "direction": "stunned, wide-eyed",
+          "emotion": "surprise"
+        },
+        {
+          "start": 402.205,
+          "end": 472.603,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "Endless times. It happens to every actress who is moderately pretty and successful. It is one of the oldest expedients in the world, and we actresses are such conspicuous targets for it! There is scarcely a man connected with the theater who doesn't make use of us in that way some time or another--authors, composers, scene designers, lawyers, orchestra leaders, even the managers themselves. To regain a wife or sweetheart's affections all they need to do is invent a love affair with one of us. The wife is always so ready to believe it. Usually we don't know a thing about it. But even when it is brought to our notice we don't mind so much. At least we have the consolation of knowing that we are the means of making many a marriage happy which might otherwise have ended in the divorce court.",
+          "direction": "didactic, flowing",
+          "emotion": "calm"
+        },
+        {
+          "start": 472.853,
+          "end": 477.976,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "But how--how could I know?",
+          "direction": "lost, searching",
+          "emotion": "fear"
+        },
+        {
+          "start": 478.226,
+          "end": 486.467,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "I can't imagine how else. Tell me, hasn't he left any of my love letters lying around?",
+          "direction": "suggestive, playful",
+          "emotion": "calm"
+        },
+        {
+          "start": 486.717,
+          "end": 490.523,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "[In alarm] No.",
+          "direction": "startled, quick",
+          "emotion": "fear"
+        },
+        {
+          "start": 490.773,
+          "end": 497.465,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "Don't be alarmed. I haven't written him any.",
+          "direction": "dismissive, light",
+          "emotion": "calm"
+        },
+        {
+          "start": 497.715,
+          "end": 502.575,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "Then what made you--?",
+          "direction": "suspicious, rapid",
+          "emotion": "fear"
+        },
+        {
+          "start": 502.825,
+          "end": 534.699,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "I might have if he had come to me frankly and said: \"I say, Sara, will you do something for me? My wife and I aren't getting on so well. Would you write me a passionate love letter that I can leave lying around at home where she may find it?\" I should certainly have done it for him. I'd have written a letter that would have made you weep into your pillow for a fortnight. I wrote ten like that for a very eminent playwright once. But he had no luck with them. His wife was such a proper person she returned them all to him unread.",
+          "direction": "storytelling, whimsical",
+          "emotion": "calm"
+        },
+        {
+          "start": 534.949,
+          "end": 539.755,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "How clever you are! How good!",
+          "direction": "awed, breathless",
+          "emotion": "joy"
+        },
+        {
+          "start": 540.005,
+          "end": 550.373,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "I'm neither better nor worse than any other girl in the theater. Even though you do consider us such monsters.",
+          "direction": "humble, sincere",
+          "emotion": "calm"
+        },
+        {
+          "start": 550.623,
+          "end": 555.865,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "[Contritely] I have been a perfect fool.",
+          "direction": "contrite, weeping",
+          "emotion": "sadness"
+        },
+        {
+          "start": 556.115,
+          "end": 581.306,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "Well, you do look a bit silly, standing there with tears in your eyes, and your face flushed with happiness because you have discovered that a little blond man with spectacles loves you, after all. My dear, no man deserves to be adored as much as that. But then it's your own affair, isn't it?",
+          "direction": "wry, affectionate",
+          "emotion": "calm"
+        },
+        {
+          "start": 581.556,
+          "end": 582.45,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "Yes.",
+          "direction": "soft, yielding",
+          "emotion": "sadness"
+        },
+        {
+          "start": 582.7,
+          "end": 590.218,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "Yet I want to give you a parting bit of advice: don't let him fool you like this again.",
+          "direction": "wise, protective",
+          "emotion": "calm"
+        },
+        {
+          "start": 590.468,
+          "end": 595.238,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "He won't. Never fear!",
+          "direction": "determined, bright",
+          "emotion": "joy"
+        },
+        {
+          "start": 595.488,
+          "end": 612.562,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "No matter what you may find in his pockets--letters, handkerchiefs, my photograph, no matter what flowers he sends, or letters he writes, or appointments he makes--don't be taken in a second time.",
+          "direction": "warning, steady",
+          "emotion": "calm"
+        },
+        {
+          "start": 612.812,
+          "end": 621.62,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "You may be sure of that. And you won't say anything to him about my coming here, will you?",
+          "direction": "relieved, conspiratorial",
+          "emotion": "joy"
+        },
+        {
+          "start": 621.87,
+          "end": 631.074,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "Not a word. I'm angry with him for not having come to me frankly for permission to use my name the way he did.",
+          "direction": "indignant, sharp",
+          "emotion": "anger"
+        },
+        {
+          "start": 631.324,
+          "end": 638.169,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "You are a dear, and I don't know how to thank you.",
+          "direction": "overwhelmed, sweet",
+          "emotion": "joy"
+        },
+        {
+          "start": 638.419,
+          "end": 641.049,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "Now you mustn't begin crying all over again.",
+          "direction": "playful, teasing",
+          "emotion": "calm"
+        },
+        {
+          "start": 641.299,
+          "end": 646.496,
+          "type": "dialogue",
+          "speaker": "EARNEST YOUNG WOMAN",
+          "text": "You have made me so happy!",
+          "direction": "exultant, crying",
+          "emotion": "joy"
+        },
+        {
+          "start": 646.496,
+          "end": 647.496,
+          "type": "staging",
+          "speaker": "",
+          "text": "[She kisses the FAMOUS ACTRESS impetuously, wetting her cheek with tears; then she rushes out. The door closes behind her. There is a pause.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 647.496,
+          "end": 657.215,
+          "type": "dialogue",
+          "speaker": "FAMOUS ACTRESS",
+          "text": "[Goes to the door of her boudoir, calls] All right, Alfred. You can come in now. She has gone.",
+          "direction": "commanding, dry",
+          "emotion": "calm"
+        },
+        {
+          "start": 657.215,
+          "end": 657.215,
+          "type": "cue",
+          "speaker": "",
+          "text": "THE CURTAIN FALLS",
+          "direction": "",
+          "emotion": ""
+        }
+      ]
+    }
+  ]
+}

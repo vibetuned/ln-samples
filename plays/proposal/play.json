@@ -1,0 +1,2467 @@
+{
+  "scenario_id": "proposal",
+  "title": "The Proposal",
+  "total_duration_seconds": 2209.75,
+  "intra_silence": 0.25,
+  "staging_pause": 1.0,
+  "inter_scene_silence": 0.75,
+  "lead_in_silence": 0.35,
+  "scenes": [
+    {
+      "scene_id": "01",
+      "title": "SCENE 1",
+      "start": 0.0,
+      "end": 2209.75,
+      "entries": [
+        {
+          "start": 0.0,
+          "end": 0.0,
+          "type": "staging",
+          "speaker": "",
+          "text": "[A drawing-room in CHUBUKOV'S house.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 0.0,
+          "end": 0.0,
+          "type": "staging",
+          "speaker": "",
+          "text": "[LOMOV enters, wearing a dress-jacket and white gloves. CHUBUKOV rises to meet him.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 0.0,
+          "end": 9.18,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "My dear fellow, whom do I see! Ivan Vassilevitch! I am extremely glad!",
+          "direction": "enthusiastic, welcoming",
+          "emotion": "joy"
+        },
+        {
+          "start": 9.18,
+          "end": 10.18,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Squeezes his hand]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 10.18,
+          "end": 18.143,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Now this is a surprise, my darling ... How are you?",
+          "direction": "warmly, affectionate",
+          "emotion": "joy"
+        },
+        {
+          "start": 18.393,
+          "end": 22.48,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Thank you. And how may you be getting on?",
+          "direction": "polite, standard",
+          "emotion": "calm"
+        },
+        {
+          "start": 22.73,
+          "end": 50.093,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "We just get along somehow, my angel, to your prayers, and so on. Sit down, please do. ... Now, you know, you shouldn't forget all about your neighbours, my darling. My dear fellow, why are you so formal in your get-up? Evening dress, gloves, and so on. Can you be going anywhere, my treasure?",
+          "direction": "chatty, inquisitive",
+          "emotion": "joy"
+        },
+        {
+          "start": 50.343,
+          "end": 56.132,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "No, I've come only to see you, honoured Stepan Stepanovitch.",
+          "direction": "deferential, sincere",
+          "emotion": "calm"
+        },
+        {
+          "start": 56.382,
+          "end": 65.63,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Then why are you in evening dress, my precious? As if you're paying a New Year's Eve visit!",
+          "direction": "amused, puzzled",
+          "emotion": "surprise"
+        },
+        {
+          "start": 65.88,
+          "end": 71.483,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Well, you see, it's like this.",
+          "direction": "hesitant, preamble",
+          "emotion": "calm"
+        },
+        {
+          "start": 71.483,
+          "end": 72.483,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Takes his arm]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 72.483,
+          "end": 99.409,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "I've come to you, honoured Stepan Stepanovitch, to trouble you with a request. Not once or twice have I already had the privilege of applying to you for help, and you have always, so to speak ... I must ask your pardon, I am getting excited. I shall drink some water, honoured Stepan Stepanovitch.",
+          "direction": "anxious, breathless",
+          "emotion": "fear"
+        },
+        {
+          "start": 99.409,
+          "end": 100.409,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Drinks.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 100.409,
+          "end": 107.638,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "[Aside] He's come to borrow money! Shan't give him any!",
+          "direction": "hushed, suspicious",
+          "emotion": "anger"
+        },
+        {
+          "start": 107.888,
+          "end": 113.33,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "[Aloud] What is it, my beauty?",
+          "direction": "sweetly, encouraging",
+          "emotion": "joy"
+        },
+        {
+          "start": 113.58,
+          "end": 136.899,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "You see, Honour Stepanitch ... I beg pardon, Stepan Honouritch ... I mean, I'm awfully excited, as you will please notice. ... In short, you alone can help me, though I don't deserve it, of course ... and haven't any right to count on your assistance. ...",
+          "direction": "stammering, nervous",
+          "emotion": "fear"
+        },
+        {
+          "start": 137.149,
+          "end": 145.701,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Oh, don't go round and round it, darling! Spit it out! Well?",
+          "direction": "impatient, blunt",
+          "emotion": "anger"
+        },
+        {
+          "start": 145.951,
+          "end": 158.635,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "One moment ... this very minute. The fact is, I've come to ask the hand of your daughter, Natalya Stepanovna, in marriage.",
+          "direction": "trembling, momentous",
+          "emotion": "fear"
+        },
+        {
+          "start": 158.885,
+          "end": 169.017,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "[Joyfully] By Jove! Ivan Vassilevitch! Say it again--I didn't hear it all!",
+          "direction": "exultant, booming",
+          "emotion": "joy"
+        },
+        {
+          "start": 169.267,
+          "end": 171.669,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "I have the honour to ask ...",
+          "direction": "timid, formal",
+          "emotion": "fear"
+        },
+        {
+          "start": 171.919,
+          "end": 183.476,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "[Interrupting] My dear fellow ... I'm so glad, and so on. ... Yes, indeed, and all that sort of thing.",
+          "direction": "overjoyed, rambling",
+          "emotion": "joy"
+        },
+        {
+          "start": 183.476,
+          "end": 184.476,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Embraces and kisses LOMOV]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 184.476,
+          "end": 193.072,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "I've been hoping for it for a long time. It's been my continual desire.",
+          "direction": "sentimental, weeping",
+          "emotion": "joy"
+        },
+        {
+          "start": 193.072,
+          "end": 194.072,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Sheds a tear]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 194.072,
+          "end": 223.318,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "And I've always loved you, my angel, as if you were my own son. May God give you both His help and His love and so on, and I did so much hope ... What am I behaving in this idiotic way for? I'm off my balance with joy, absolutely off my balance! Oh, with all my soul ... I'll go and call Natasha, and all that.",
+          "direction": "hysterical, ecstatic",
+          "emotion": "joy"
+        },
+        {
+          "start": 223.568,
+          "end": 232.188,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "[Greatly moved] Honoured Stepan Stepanovitch, do you think I may count on her consent?",
+          "direction": "moved, hopeful",
+          "emotion": "joy"
+        },
+        {
+          "start": 232.438,
+          "end": 248.179,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Why, of course, my darling, and ... as if she won't consent! She's in love; egad, she's like a love-sick cat, and so on. ... Shan't be long!",
+          "direction": "boisterous, confident",
+          "emotion": "joy"
+        },
+        {
+          "start": 248.179,
+          "end": 249.179,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Exit.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 249.179,
+          "end": 294.667,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "It's cold ... I'm trembling all over, just as if I'd got an examination before me. The great thing is, I must have my mind made up. If I give myself time to think, to hesitate, to talk a lot, to look for an ideal, or for real love, then I'll never get married. ... Brr! ... It's cold! Natalya Stepanovna is an excellent housekeeper, not bad-looking, well-educated. ... What more do I want? But I'm getting a noise in my ears from excitement.",
+          "direction": "internal monologue, panicked",
+          "emotion": "fear"
+        },
+        {
+          "start": 294.667,
+          "end": 295.667,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Drinks]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 295.667,
+          "end": 361.205,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "And it's impossible for me not to marry. ... In the first place, I'm already 35--a critical age, so to speak. In the second place, I ought to lead a quiet and regular life. ... I suffer from palpitations, I'm excitable and always getting awfully upset. ... At this very moment my lips are trembling, and there's a twitch in my right eyebrow. ... But the very worst of all is the way I sleep. I no sooner get into bed and begin to go off when suddenly something in my left side gives a pull, and I can feel it in my shoulder and head. ... I jump up like a lunatic, walk about a bit, and lie down again, but as soon as I begin to get off to sleep there's another pull! And this may happen twenty times. ...",
+          "direction": "hyperventilating, neurotic",
+          "emotion": "fear"
+        },
+        {
+          "start": 361.205,
+          "end": 362.205,
+          "type": "staging",
+          "speaker": "",
+          "text": "[NATALYA STEPANOVNA comes in.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 362.205,
+          "end": 371.612,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Well, there! It's you, and papa said, \"Go; there's a merchant come for his goods.\" How do you do, Ivan Vassilevitch!",
+          "direction": "bright, cheerful",
+          "emotion": "joy"
+        },
+        {
+          "start": 371.862,
+          "end": 374.16,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "How do you do, honoured Natalya Stepanovna?",
+          "direction": "stiff, formal",
+          "emotion": "calm"
+        },
+        {
+          "start": 374.41,
+          "end": 387.685,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "You must excuse my apron and néligé ... we're shelling peas for drying. Why haven't you been here for such a long time? Sit down.",
+          "direction": "hospitable, breezy",
+          "emotion": "joy"
+        },
+        {
+          "start": 387.685,
+          "end": 388.685,
+          "type": "staging",
+          "speaker": "",
+          "text": "[They seat themselves]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 388.685,
+          "end": 393.958,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Won't you have some lunch?",
+          "direction": "inviting, casual",
+          "emotion": "joy"
+        },
+        {
+          "start": 394.208,
+          "end": 400.957,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "No, thank you, I've had some already.",
+          "direction": "polite, brief",
+          "emotion": "calm"
+        },
+        {
+          "start": 401.207,
+          "end": 449.191,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Then smoke. ... Here are the matches. ... The weather is splendid now, but yesterday it was so wet that the workmen didn't do anything all day. How much hay have you stacked? Just think, I felt greedy and had a whole field cut, and now I'm not at all pleased about it because I'm afraid my hay may rot. I ought to have waited a bit. But what's this? Why, you're in evening dress! Well, I never! Are you going to a ball, or what?--though I must say you look better. Tell me, why are you got up like that?",
+          "direction": "chatty, observant",
+          "emotion": "joy"
+        },
+        {
+          "start": 449.441,
+          "end": 467.656,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "[Excited] You see, honoured Natalya Stepanovna ... the fact is, I've made up my mind to ask you to hear me out. ... Of course you'll be surprised and perhaps even angry, but a ...",
+          "direction": "strained, brave",
+          "emotion": "fear"
+        },
+        {
+          "start": 467.906,
+          "end": 472.857,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "[Aside] It's awfully cold!",
+          "direction": "whispered, shivering",
+          "emotion": "fear"
+        },
+        {
+          "start": 473.107,
+          "end": 477.24,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "What's the matter?",
+          "direction": "curious, slight",
+          "emotion": "surprise"
+        },
+        {
+          "start": 477.24,
+          "end": 478.24,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Pause]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 478.24,
+          "end": 479.086,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Well?",
+          "direction": "prompting, expectant",
+          "emotion": "surprise"
+        },
+        {
+          "start": 479.336,
+          "end": 528.035,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "I shall try to be brief. You must know, honoured Natalya Stepanovna, that I have long, since my childhood, in fact, had the privilege of knowing your family. My late aunt and her husband, from whom, as you know, I inherited my land, always had the greatest respect for your father and your late mother. The Lomovs and the Chubukovs have always had the most friendly, and I might almost say the most affectionate, regard for each other. And, as you know, my land is a near neighbour of yours. You will remember that my Oxen Meadows touch your birchwoods.",
+          "direction": "rehearsed, flowing",
+          "emotion": "calm"
+        },
+        {
+          "start": 528.285,
+          "end": 536.235,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Excuse my interrupting you. You say, \"my Oxen Meadows. ...\" But are they yours?",
+          "direction": "sharp, inquisitive",
+          "emotion": "surprise"
+        },
+        {
+          "start": 536.485,
+          "end": 539.413,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Yes, mine.",
+          "direction": "firm, certain",
+          "emotion": "calm"
+        },
+        {
+          "start": 539.663,
+          "end": 547.788,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "What are you talking about? Oxen Meadows are ours, not yours!",
+          "direction": "indignant, sharp",
+          "emotion": "anger"
+        },
+        {
+          "start": 548.038,
+          "end": 554.957,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "No, mine, honoured Natalya Stepanovna.",
+          "direction": "defensive, insistent",
+          "emotion": "anger"
+        },
+        {
+          "start": 555.207,
+          "end": 562.959,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Well, I never knew that before. How do you make that out?",
+          "direction": "bewildered, questioning",
+          "emotion": "surprise"
+        },
+        {
+          "start": 563.209,
+          "end": 571.314,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "How? I'm speaking of those Oxen Meadows which are wedged in between your birchwoods and the Burnt Marsh.",
+          "direction": "explanatory, precise",
+          "emotion": "calm"
+        },
+        {
+          "start": 571.564,
+          "end": 574.971,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Yes, yes. ... They're ours.",
+          "direction": "stubborn, dismissive",
+          "emotion": "anger"
+        },
+        {
+          "start": 575.221,
+          "end": 582.966,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "No, you're mistaken, honoured Natalya Stepanovna, they're mine.",
+          "direction": "heated, correcting",
+          "emotion": "anger"
+        },
+        {
+          "start": 583.216,
+          "end": 591.081,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Just think, Ivan Vassilevitch! How long have they been yours?",
+          "direction": "challenging, incredulous",
+          "emotion": "surprise"
+        },
+        {
+          "start": 591.331,
+          "end": 594.431,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "How long? As long as I can remember.",
+          "direction": "matter-of-fact",
+          "emotion": "calm"
+        },
+        {
+          "start": 594.681,
+          "end": 600.478,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Really, you won't get me to believe that!",
+          "direction": "scoffing, incredulous",
+          "emotion": "anger"
+        },
+        {
+          "start": 600.728,
+          "end": 649.603,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "But you can see from the documents, honoured Natalya Stepanovna. Oxen Meadows, it's true, were once the subject of dispute, but now everybody knows that they are mine. There's nothing to argue about. You see, my aunt's grandmother gave the free use of these Meadows in perpetuity to the peasants of your father's grandfather, in return for which they were to make bricks for her. The peasants belonging to your father's grandfather had the free use of the Meadows for forty years, and had got into the habit of regarding them as their own, when it happened that ...",
+          "direction": "pedantic, rambling",
+          "emotion": "calm"
+        },
+        {
+          "start": 649.853,
+          "end": 658.714,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "I can't make head or tail of all this about aunts and grandfathers and grandmothers! The Meadows are ours, and that's all.",
+          "direction": "frustrated, impatient",
+          "emotion": "anger"
+        },
+        {
+          "start": 658.964,
+          "end": 661.233,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Mine",
+          "direction": "sharp, monosyllabic",
+          "emotion": "anger"
+        },
+        {
+          "start": 661.483,
+          "end": 680.01,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Ours! You can go on proving it for two days on end, you can go and put on fifteen dress-jackets, but I tell you they're ours, ours, ours! I don't want anything of yours and I don't want to give up anything of mine. So there!",
+          "direction": "shouting, defiant",
+          "emotion": "anger"
+        },
+        {
+          "start": 680.26,
+          "end": 691.512,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Natalya Ivanovna, I don't want the Meadows, but I am acting on principle. If you like, I'll make you a present of them.",
+          "direction": "appeasing, desperate",
+          "emotion": "fear"
+        },
+        {
+          "start": 691.762,
+          "end": 736.054,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "I can make you a present of them myself, because they're mine! Your behaviour, Ivan Vassilevitch, is strange, to say the least! Up to this we have always thought of you as a good neighbour, a friend: last year we lent you our threshing-machine, although on that account we had to put off our own threshing till November, but you behave to us as if we were gipsies. Giving me my own land, indeed! No, really, that's not at all neighbourly! In my opinion, it's even impudent, if you want to know....",
+          "direction": "scathing, offended",
+          "emotion": "disgust"
+        },
+        {
+          "start": 736.304,
+          "end": 752.071,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Then you make out that I'm a land-grabber? Madam, never in my life have I grabbed anybody else's land, and I shan't allow anybody to accuse me of having done so. ...",
+          "direction": "indignant, wounded",
+          "emotion": "anger"
+        },
+        {
+          "start": 752.071,
+          "end": 753.071,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Quickly steps to the carafe and drinks more water]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 753.071,
+          "end": 755.573,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Oxen Meadows are mine!",
+          "direction": "shouting, possessive",
+          "emotion": "anger"
+        },
+        {
+          "start": 755.823,
+          "end": 760.981,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "It's not true, they're ours!",
+          "direction": "screaming, defiant",
+          "emotion": "anger"
+        },
+        {
+          "start": 761.231,
+          "end": 763.474,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Mine!",
+          "direction": "explosive, brief",
+          "emotion": "anger"
+        },
+        {
+          "start": 763.724,
+          "end": 770.495,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "It's not true! I'll prove it! I'll send my mowers out to the Meadows this very day!",
+          "direction": "threatening, frantic",
+          "emotion": "anger"
+        },
+        {
+          "start": 770.745,
+          "end": 773.049,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "What?",
+          "direction": "shocked, high-pitched",
+          "emotion": "surprise"
+        },
+        {
+          "start": 773.299,
+          "end": 780.06,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "My mowers will be there this very day!",
+          "direction": "menacing, rapid",
+          "emotion": "anger"
+        },
+        {
+          "start": 780.31,
+          "end": 782.736,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "I'll give it to them in the neck!",
+          "direction": "aggressive, violent",
+          "emotion": "anger"
+        },
+        {
+          "start": 782.986,
+          "end": 784.387,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "You dare!",
+          "direction": "challenging, fierce",
+          "emotion": "anger"
+        },
+        {
+          "start": 784.637,
+          "end": 793.689,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "[Clutches at his heart] Oxen Meadows are mine! You understand? Mine!",
+          "direction": "clutching, desperate",
+          "emotion": "fear"
+        },
+        {
+          "start": 793.939,
+          "end": 804.872,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Please don't shout! You can shout yourself hoarse in your own house, but here I must ask you to restrain yourself!",
+          "direction": "hushed, reprimanding",
+          "emotion": "disgust"
+        },
+        {
+          "start": 805.122,
+          "end": 820.06,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "If it wasn't, madam, for this awful, excruciating palpitation, if my whole inside wasn't upset, I'd talk to you in a different way! [Yells] Oxen Meadows are mine!",
+          "direction": "agonized, screaming",
+          "emotion": "fear"
+        },
+        {
+          "start": 820.31,
+          "end": 822.391,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Ours!",
+          "direction": "shouting, stubborn",
+          "emotion": "anger"
+        },
+        {
+          "start": 822.641,
+          "end": 824.884,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Mine!",
+          "direction": "explosive, brief",
+          "emotion": "anger"
+        },
+        {
+          "start": 825.134,
+          "end": 827.215,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Ours!",
+          "direction": "shouting, stubborn",
+          "emotion": "anger"
+        },
+        {
+          "start": 827.465,
+          "end": 829.708,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Mine!",
+          "direction": "explosive, brief",
+          "emotion": "anger"
+        },
+        {
+          "start": 829.708,
+          "end": 830.708,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Enter CHUBUKOV.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 830.708,
+          "end": 837.444,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "What's the matter? What are you shouting at?",
+          "direction": "confused, booming",
+          "emotion": "surprise"
+        },
+        {
+          "start": 837.694,
+          "end": 844.167,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Papa, please tell to this gentleman who owns Oxen Meadows, we or he?",
+          "direction": "pleading, urgent",
+          "emotion": "fear"
+        },
+        {
+          "start": 844.417,
+          "end": 850.025,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "[To LOMOV] Darling, the Meadows are ours!",
+          "direction": "authoritative, booming",
+          "emotion": "anger"
+        },
+        {
+          "start": 850.275,
+          "end": 877.405,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "But, please, Stepan Stepanitch, how can they be yours? Do be a reasonable man! My aunt's grandmother gave the Meadows for the temporary and free use of your grandfather's peasants. The peasants used the land for forty years and got as accustomed to it as if it was their own, when it happened that ...",
+          "direction": "fast, pedantic",
+          "emotion": "anger"
+        },
+        {
+          "start": 877.655,
+          "end": 900.413,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Excuse me, my precious. ... You forget just this, that the peasants didn't pay your grandmother and all that, because the Meadows were in dispute, and so on. And now everybody knows that they're ours. It means that you haven't seen the plan.",
+          "direction": "patronizing, smooth",
+          "emotion": "joy"
+        },
+        {
+          "start": 900.663,
+          "end": 907.357,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "I'll prove to you that they're mine!",
+          "direction": "defiant, shouting",
+          "emotion": "anger"
+        },
+        {
+          "start": 907.607,
+          "end": 910.575,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "You won't prove it, my darling.",
+          "direction": "dismissive, mocking",
+          "emotion": "joy"
+        },
+        {
+          "start": 910.825,
+          "end": 913.455,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "I shall!",
+          "direction": "sharp, brief",
+          "emotion": "anger"
+        },
+        {
+          "start": 913.705,
+          "end": 940.898,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Dear one, why yell like that? You won't prove anything just by yelling. I don't want anything of yours, and don't intend to give up what I have. Why should I? And you know, my beloved, that if you propose to go on arguing about it, I'd much sooner give up the meadows to the peasants than to you. There!",
+          "direction": "condescending, firm",
+          "emotion": "joy"
+        },
+        {
+          "start": 941.148,
+          "end": 949.052,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "I don't understand! How have you the right to give away somebody else's property?",
+          "direction": "bewildered, shouting",
+          "emotion": "anger"
+        },
+        {
+          "start": 949.302,
+          "end": 971.161,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "You may take it that I know whether I have the right or not. Because, young man, I'm not used to being spoken to in that tone of voice, and so on: I, young man, am twice your age, and ask you to speak to me without agitating yourself, and all that.",
+          "direction": "stern, paternal",
+          "emotion": "joy"
+        },
+        {
+          "start": 971.411,
+          "end": 992.424,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "No, you just think I'm a fool and want to have me on! You call my land yours, and then you want me to talk to you calmly and politely! Good neighbours don't behave like that, Stepan Stepanitch! You're not a neighbour, you're a grabber!",
+          "direction": "furious, accusing",
+          "emotion": "anger"
+        },
+        {
+          "start": 992.674,
+          "end": 998.785,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "What's that? What did you say?",
+          "direction": "shocked, sharp",
+          "emotion": "surprise"
+        },
+        {
+          "start": 999.035,
+          "end": 1003.438,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Papa, send the mowers out to the Meadows at once!",
+          "direction": "commanding, frantic",
+          "emotion": "anger"
+        },
+        {
+          "start": 1003.688,
+          "end": 1008.245,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "What did you say, sir?",
+          "direction": "confused, booming",
+          "emotion": "surprise"
+        },
+        {
+          "start": 1008.495,
+          "end": 1017.27,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Oxen Meadows are ours, and I shan't give them up, shan't give them up, shan't give them up!",
+          "direction": "hysterical, repetitive",
+          "emotion": "anger"
+        },
+        {
+          "start": 1017.52,
+          "end": 1023.381,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "We'll see! I'll have the matter taken to court, and then I'll show you!",
+          "direction": "threatening, legalistic",
+          "emotion": "anger"
+        },
+        {
+          "start": 1023.631,
+          "end": 1044.544,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "To court? You can take it to court, and all that! You can! I know you; you're just on the look-out for a chance to go to court, and all that. ... You pettifogger! All your people were like that! All of them!",
+          "direction": "scornful, mocking",
+          "emotion": "anger"
+        },
+        {
+          "start": 1044.794,
+          "end": 1058.168,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Never mind about my people! The Lomovs have all been honourable people, and not one has ever been tried for embezzlement, like your grandfather!",
+          "direction": "defensive, shouting",
+          "emotion": "anger"
+        },
+        {
+          "start": 1058.418,
+          "end": 1065.312,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "You Lomovs have had lunacy in your family, all of you!",
+          "direction": "insulting, booming",
+          "emotion": "anger"
+        },
+        {
+          "start": 1065.562,
+          "end": 1068.777,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "All, all, all!",
+          "direction": "shouting, repetitive",
+          "emotion": "anger"
+        },
+        {
+          "start": 1069.027,
+          "end": 1079.91,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Your grandfather was a drunkard, and your younger aunt, Nastasya Mihailovna, ran away with an architect, and so on.",
+          "direction": "venomous, mocking",
+          "emotion": "anger"
+        },
+        {
+          "start": 1080.16,
+          "end": 1085.669,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "And your mother was hump-backed.",
+          "direction": "sharp, biting",
+          "emotion": "anger"
+        },
+        {
+          "start": 1085.669,
+          "end": 1086.669,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Clutches at his heart]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1086.669,
+          "end": 1097.125,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Something pulling in my side. ... My head. ... Help! Water!",
+          "direction": "gasping, dying",
+          "emotion": "fear"
+        },
+        {
+          "start": 1097.375,
+          "end": 1103.925,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Your father was a guzzling gambler!",
+          "direction": "venomous, shouting",
+          "emotion": "anger"
+        },
+        {
+          "start": 1104.175,
+          "end": 1111.381,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "And there haven't been many backbiters to equal your aunt!",
+          "direction": "scathing, sharp",
+          "emotion": "anger"
+        },
+        {
+          "start": 1111.631,
+          "end": 1133.977,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "My left foot has gone to sleep. ... You're an intriguer. ... Oh, my heart! ... And it's an open secret that before the last elections you bri ... I can see stars. ... Where's my hat?",
+          "direction": "delirious, fading",
+          "emotion": "fear"
+        },
+        {
+          "start": 1134.227,
+          "end": 1139.625,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "It's low! It's dishonest! It's mean!",
+          "direction": "indignant, sharp",
+          "emotion": "anger"
+        },
+        {
+          "start": 1139.875,
+          "end": 1147.693,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "And you're just a malicious, double-faced intriguer! Yes!",
+          "direction": "scornful, shouting",
+          "emotion": "anger"
+        },
+        {
+          "start": 1147.943,
+          "end": 1166.165,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Here's my hat. ... My heart! ... Which way? Where's the door? Oh! ... I think I'm dying. ... My foot's quite numb. ...",
+          "direction": "weak, fading",
+          "emotion": "fear"
+        },
+        {
+          "start": 1166.165,
+          "end": 1167.165,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Goes to the door.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1167.165,
+          "end": 1174.03,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "[Following him] And don't set foot in my house again!",
+          "direction": "furious, shouting",
+          "emotion": "anger"
+        },
+        {
+          "start": 1174.28,
+          "end": 1179.704,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Take it to court! We'll see!",
+          "direction": "defiant, shouting",
+          "emotion": "anger"
+        },
+        {
+          "start": 1179.704,
+          "end": 1180.704,
+          "type": "staging",
+          "speaker": "",
+          "text": "[LOMOV staggers out.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1180.704,
+          "end": 1183.169,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Devil take him!",
+          "direction": "exasperated, booming",
+          "emotion": "anger"
+        },
+        {
+          "start": 1183.169,
+          "end": 1184.169,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Walks about in excitement.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1184.169,
+          "end": 1189.894,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "What a rascal! What trust can one have in one's neighbours after that!",
+          "direction": "scornful, muttering",
+          "emotion": "disgust"
+        },
+        {
+          "start": 1190.144,
+          "end": 1195.566,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "The villain! The scarecrow!",
+          "direction": "mocking, booming",
+          "emotion": "disgust"
+        },
+        {
+          "start": 1195.816,
+          "end": 1202.577,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "The monster! First he takes our land and then he has the impudence to abuse us.",
+          "direction": "outraged, indignant",
+          "emotion": "disgust"
+        },
+        {
+          "start": 1202.827,
+          "end": 1214.897,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "And that blind hen, yes, that turnip-ghost has the confounded cheek to make a proposal, and so on! What? A proposal!",
+          "direction": "scornful, mocking",
+          "emotion": "disgust"
+        },
+        {
+          "start": 1215.147,
+          "end": 1218.722,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "What proposal?",
+          "direction": "confused, sharp",
+          "emotion": "surprise"
+        },
+        {
+          "start": 1218.972,
+          "end": 1224.694,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Why, he came here so as to propose to you.",
+          "direction": "sneering, mocking",
+          "emotion": "disgust"
+        },
+        {
+          "start": 1224.944,
+          "end": 1232.476,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "To propose? To me? Why didn't you tell me so before?",
+          "direction": "shocked, high-pitched",
+          "emotion": "surprise"
+        },
+        {
+          "start": 1232.726,
+          "end": 1241.619,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "So he dresses up in evening clothes. The stuffed sausage! The wizen-faced frump!",
+          "direction": "mocking, insulting",
+          "emotion": "disgust"
+        },
+        {
+          "start": 1241.869,
+          "end": 1246.799,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "To propose to me? Ah!",
+          "direction": "shocked, wailing",
+          "emotion": "surprise"
+        },
+        {
+          "start": 1246.799,
+          "end": 1247.799,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Falls into an easy-chair and wails]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1247.799,
+          "end": 1254.707,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Bring him back! Back! Ah! Bring him here.",
+          "direction": "hysterical, weeping",
+          "emotion": "fear"
+        },
+        {
+          "start": 1254.957,
+          "end": 1258.38,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Bring whom here?",
+          "direction": "confused, booming",
+          "emotion": "surprise"
+        },
+        {
+          "start": 1258.63,
+          "end": 1262.264,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Quick, quick! I'm ill! Fetch him!",
+          "direction": "panicked, frantic",
+          "emotion": "fear"
+        },
+        {
+          "start": 1262.264,
+          "end": 1263.264,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Hysterics.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1263.264,
+          "end": 1268.99,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "What's that? What's the matter with you?",
+          "direction": "alarmed, booming",
+          "emotion": "fear"
+        },
+        {
+          "start": 1268.99,
+          "end": 1269.99,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Clutches at his head]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1269.99,
+          "end": 1279.316,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Oh, unhappy man that I am! I'll shoot myself! I'll hang myself! We've done for her!",
+          "direction": "desperate, frantic",
+          "emotion": "fear"
+        },
+        {
+          "start": 1279.566,
+          "end": 1283.962,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "I'm dying! Fetch him!",
+          "direction": "hysterical, screaming",
+          "emotion": "fear"
+        },
+        {
+          "start": 1284.212,
+          "end": 1289.886,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Tfoo! At once. Don't yell!",
+          "direction": "stern, commanding",
+          "emotion": "anger"
+        },
+        {
+          "start": 1289.886,
+          "end": 1290.886,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Runs out. A pause. NATALYA STEPANOVNA wails.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1290.886,
+          "end": 1297.649,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "What have they done to me! Fetch him back! Fetch him!",
+          "direction": "wailing, frantic",
+          "emotion": "fear"
+        },
+        {
+          "start": 1297.649,
+          "end": 1298.649,
+          "type": "staging",
+          "speaker": "",
+          "text": "[A pause.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1297.649,
+          "end": 1298.649,
+          "type": "staging",
+          "speaker": "",
+          "text": "[CHUBUKOV runs in.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1298.649,
+          "end": 1308.813,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "He's coming, and so on, devil take him! Ouf! Talk to him yourself; I don't want to. ...",
+          "direction": "exasperated, booming",
+          "emotion": "anger"
+        },
+        {
+          "start": 1309.063,
+          "end": 1313.267,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "[Wails] Fetch him!",
+          "direction": "wailing, frantic",
+          "emotion": "fear"
+        },
+        {
+          "start": 1313.517,
+          "end": 1333.898,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "[Yells] He's coming, I tell you. Oh, what a burden, Lord, to be the father of a grown-up daughter! I'll cut my throat! I will, indeed! We cursed him, abused him, drove him out, and it's all you ... you!",
+          "direction": "furious, screaming",
+          "emotion": "anger"
+        },
+        {
+          "start": 1334.148,
+          "end": 1337.438,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "No, it was you!",
+          "direction": "accusatory, sharp",
+          "emotion": "anger"
+        },
+        {
+          "start": 1337.688,
+          "end": 1343.413,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "I tell you it's not my fault.",
+          "direction": "defensive, booming",
+          "emotion": "anger"
+        },
+        {
+          "start": 1343.413,
+          "end": 1344.413,
+          "type": "staging",
+          "speaker": "",
+          "text": "[LOMOV appears at the door]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1344.413,
+          "end": 1349.301,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Now you talk to him yourself",
+          "direction": "dismissive, booming",
+          "emotion": "anger"
+        },
+        {
+          "start": 1349.301,
+          "end": 1350.301,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Exit.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1349.301,
+          "end": 1350.301,
+          "type": "staging",
+          "speaker": "",
+          "text": "[LOMOV enters, exhausted.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1350.301,
+          "end": 1362.194,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "My heart's palpitating awfully. ... My foot's gone to sleep. ... There's something keeps pulling in my side.",
+          "direction": "weak, gasping",
+          "emotion": "fear"
+        },
+        {
+          "start": 1362.444,
+          "end": 1373.511,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Forgive us, Ivan Vassilevitch, we were all a little heated. ... I remember now: Oxen Meadows really are yours.",
+          "direction": "apologetic, soft",
+          "emotion": "joy"
+        },
+        {
+          "start": 1373.761,
+          "end": 1384.958,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "My heart's beating awfully. ... My Meadows. ... My eyebrows are both twitching. ...",
+          "direction": "weak, trembling",
+          "emotion": "fear"
+        },
+        {
+          "start": 1385.208,
+          "end": 1394.616,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "The Meadows are yours, yes, yours. ... Do sit down. ...",
+          "direction": "gentle, soothing",
+          "emotion": "joy"
+        },
+        {
+          "start": 1394.616,
+          "end": 1395.616,
+          "type": "staging",
+          "speaker": "",
+          "text": "[They sit]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1395.616,
+          "end": 1400.502,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "We were wrong. ...",
+          "direction": "soft, humble",
+          "emotion": "joy"
+        },
+        {
+          "start": 1400.752,
+          "end": 1408.64,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "I did it on principle. ... My land is worth little to me, but the principle ...",
+          "direction": "earnest, steady",
+          "emotion": "calm"
+        },
+        {
+          "start": 1408.89,
+          "end": 1417.987,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Yes, the principle, just so. ... Now let's talk of something else.",
+          "direction": "bright, encouraging",
+          "emotion": "joy"
+        },
+        {
+          "start": 1418.237,
+          "end": 1426.91,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "The more so as I have evidence. My aunt's grandmother gave the land to your father's grandfather's peasants ...",
+          "direction": "pedantic, steady",
+          "emotion": "calm"
+        },
+        {
+          "start": 1427.16,
+          "end": 1434.016,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Yes, yes, let that pass. ...",
+          "direction": "soft, agreeable",
+          "emotion": "joy"
+        },
+        {
+          "start": 1434.016,
+          "end": 1435.016,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Aside]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1435.016,
+          "end": 1441.311,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "I wish I knew how to get him started. ...",
+          "direction": "whispered, anxious",
+          "emotion": "fear"
+        },
+        {
+          "start": 1441.311,
+          "end": 1442.311,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Aloud]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1442.311,
+          "end": 1449.05,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Are you going to start shooting soon?",
+          "direction": "mocking, playful",
+          "emotion": "surprise"
+        },
+        {
+          "start": 1449.3,
+          "end": 1466.449,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "I'm thinking of having a go at the blackcock, honoured Natalya Stepanovna, after the harvest. Oh, have you heard? Just think, what a misfortune I've had! My dog Guess, whom you know, has gone lame.",
+          "direction": "sad, conversational",
+          "emotion": "calm"
+        },
+        {
+          "start": 1466.699,
+          "end": 1470.415,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "What a pity! Why?",
+          "direction": "sympathetic, soft",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1470.665,
+          "end": 1477.505,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "I don't know. ... Must have got twisted, or bitten by some other dog. ...",
+          "direction": "sighing, uncertain",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1477.505,
+          "end": 1478.505,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Sighs]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1478.505,
+          "end": 1487.474,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "My very best dog, to say nothing of the expense. I gave Mironov 125 roubles for him.",
+          "direction": "proud, slightly sad",
+          "emotion": "sadness"
+        },
+        {
+          "start": 1487.724,
+          "end": 1493.643,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "It was too much, Ivan Vassilevitch.",
+          "direction": "gentle, correcting",
+          "emotion": "calm"
+        },
+        {
+          "start": 1493.893,
+          "end": 1497.933,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "I think it was very cheap. He's a first-rate dog.",
+          "direction": "defensive, steady",
+          "emotion": "calm"
+        },
+        {
+          "start": 1498.183,
+          "end": 1507.158,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Papa gave 85 roubles for his Squeezer, and Squeezer is heaps better than Guess!",
+          "direction": "boisterous, bragging",
+          "emotion": "joy"
+        },
+        {
+          "start": 1507.408,
+          "end": 1513.79,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Squeezer better than. Guess? What an idea!",
+          "direction": "mocking, laughing",
+          "emotion": "surprise"
+        },
+        {
+          "start": 1513.79,
+          "end": 1514.79,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Laughs]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1514.79,
+          "end": 1516.806,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Squeezer better than Guess!",
+          "direction": "laughing, mocking",
+          "emotion": "joy"
+        },
+        {
+          "start": 1517.056,
+          "end": 1530.373,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Of course he's better! Of course, Squeezer is young, he may develop a bit, but on points and pedigree he's better than anything that even Volchanetsky has got.",
+          "direction": "confident, bragging",
+          "emotion": "joy"
+        },
+        {
+          "start": 1530.623,
+          "end": 1541.941,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Excuse me, Natalya Stepanovna, but you forget that he is overshot, and an overshot always means the dog is a bad hunter!",
+          "direction": "pedantic, correcting",
+          "emotion": "calm"
+        },
+        {
+          "start": 1542.191,
+          "end": 1548.499,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Overshot, is he? The first time I hear it!",
+          "direction": "shocked, sharp",
+          "emotion": "surprise"
+        },
+        {
+          "start": 1548.749,
+          "end": 1553.054,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "I assure you that his lower jaw is shorter than the upper.",
+          "direction": "precise, technical",
+          "emotion": "calm"
+        },
+        {
+          "start": 1553.304,
+          "end": 1557.193,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Have you measured?",
+          "direction": "incredulous, sharp",
+          "emotion": "surprise"
+        },
+        {
+          "start": 1557.443,
+          "end": 1567.544,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Yes. He's all right at following, of course, but if you want him to get hold of anything ...",
+          "direction": "steady, explanatory",
+          "emotion": "calm"
+        },
+        {
+          "start": 1567.794,
+          "end": 1586.481,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "In the first place, our Squeezer is a thoroughbred animal, the son of Harness and Chisels, while there's no getting at the pedigree of your dog at all. ... He's old and as ugly as a worn-out cab-horse.",
+          "direction": "scornful, mocking",
+          "emotion": "disgust"
+        },
+        {
+          "start": 1586.481,
+          "end": 1587.481,
+          "type": "staging",
+          "speaker": "",
+          "text": "He is old, but I wouldn't take five Squeezers for him. ... Why, how can you? ... Guess is a dog; as for Squeezer, well, it's too funny to argue. ...Anybody you like has a dog as good as Squeezer ... you may find them under every bush almost. Twenty-five roubles would be a handsome price to pay for him.",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1587.481,
+          "end": 1616.665,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "There's some demon of contradiction in you today, Ivan Vassilevitch. First you pretend that the Meadows are yours; now, that Guess is better than Squeezer. I don't like people who don't say what they mean, because you know perfectly well that Squeezer is a hundred times better than your silly Guess. Why do you want to say it isn't?",
+          "direction": "scathing, mocking",
+          "emotion": "disgust"
+        },
+        {
+          "start": 1616.915,
+          "end": 1627.977,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "I see, Natalya Stepanovna, that you consider me either blind or a fool. You must realize that Squeezer is overshot!",
+          "direction": "indignant, shouting",
+          "emotion": "anger"
+        },
+        {
+          "start": 1628.227,
+          "end": 1631.85,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "It's not true.",
+          "direction": "sharp, defiant",
+          "emotion": "anger"
+        },
+        {
+          "start": 1632.1,
+          "end": 1634.413,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "He is!",
+          "direction": "explosive, brief",
+          "emotion": "anger"
+        },
+        {
+          "start": 1634.663,
+          "end": 1637.754,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "It's not true!",
+          "direction": "screaming, defiant",
+          "emotion": "anger"
+        },
+        {
+          "start": 1638.004,
+          "end": 1642.086,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Why shout, madam?",
+          "direction": "shouting, annoyed",
+          "emotion": "anger"
+        },
+        {
+          "start": 1642.336,
+          "end": 1651.455,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Why talk rot? It's awful! It's time your Guess was shot, and you compare him with Squeezer!",
+          "direction": "furious, mocking",
+          "emotion": "anger"
+        },
+        {
+          "start": 1651.705,
+          "end": 1660.188,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Excuse me; I cannot continue this discussion: my heart is palpitating.",
+          "direction": "weak, gasping",
+          "emotion": "fear"
+        },
+        {
+          "start": 1660.438,
+          "end": 1667.866,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "I've noticed that those hunters argue most who know least.",
+          "direction": "scornful, mocking",
+          "emotion": "disgust"
+        },
+        {
+          "start": 1668.116,
+          "end": 1675.911,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Madam, please be silent. ... My heart is going to pieces. ...",
+          "direction": "desperate, gasping",
+          "emotion": "fear"
+        },
+        {
+          "start": 1675.911,
+          "end": 1676.911,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Shouts]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1676.911,
+          "end": 1679.499,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Shut up!",
+          "direction": "explosive, shouting",
+          "emotion": "anger"
+        },
+        {
+          "start": 1679.749,
+          "end": 1688.565,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "I shan't shut up until you acknowledge that Squeezer is a hundred times better than your Guess!",
+          "direction": "defiant, screaming",
+          "emotion": "anger"
+        },
+        {
+          "start": 1688.815,
+          "end": 1699.804,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "A hundred times worse! Be hanged to your Squeezer! His head ... eyes ... shoulder ...",
+          "direction": "furious, rambling",
+          "emotion": "anger"
+        },
+        {
+          "start": 1700.054,
+          "end": 1708.02,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "There's no need to hang your silly Guess; he's half-dead already!",
+          "direction": "mocking, dismissive",
+          "emotion": "disgust"
+        },
+        {
+          "start": 1708.27,
+          "end": 1714.69,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "[Weeps] Shut up! My heart's bursting!",
+          "direction": "sobbing, desperate",
+          "emotion": "fear"
+        },
+        {
+          "start": 1714.94,
+          "end": 1716.846,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "I shan't shut up.",
+          "direction": "stubborn, defiant",
+          "emotion": "anger"
+        },
+        {
+          "start": 1716.846,
+          "end": 1717.846,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Enter CHUBUKOV.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1717.846,
+          "end": 1722.456,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "What's the matter now?",
+          "direction": "confused, booming",
+          "emotion": "surprise"
+        },
+        {
+          "start": 1722.706,
+          "end": 1731.436,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Papa, tell us truly, which is the better dog, our Squeezer or his Guess.",
+          "direction": "pleading, eager",
+          "emotion": "joy"
+        },
+        {
+          "start": 1731.686,
+          "end": 1742.235,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Stepan Stepanovitch, I implore you to tell me just one thing: is your Squeezer overshot or not? Yes or no?",
+          "direction": "anxious, rapid",
+          "emotion": "fear"
+        },
+        {
+          "start": 1742.485,
+          "end": 1752.585,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "And suppose he is? What does it matter? He's the best dog in the district for all that, and so on.",
+          "direction": "dismissive, smooth",
+          "emotion": "joy"
+        },
+        {
+          "start": 1752.835,
+          "end": 1756.641,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "But isn't my Guess better? Really, now?",
+          "direction": "desperate, pleading",
+          "emotion": "fear"
+        },
+        {
+          "start": 1756.891,
+          "end": 1785.771,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Don't excite yourself, my precious one. ... Allow me. ... Your Guess certainly has his good points. ... He's pure-bred, firm on his feet, has well-sprung ribs, and all that. But, my dear man, if you want to know the truth, that dog has two defects: he's old and he's short in the muzzle.",
+          "direction": "paternal, smooth",
+          "emotion": "joy"
+        },
+        {
+          "start": 1786.021,
+          "end": 1805.986,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Excuse me, my heart. ... Let's take the facts. ... You will remember that on the Marusinsky hunt my Guess ran neck-and-neck with the Count's dog, while your Squeezer was left a whole verst behind.",
+          "direction": "defiant, shouting",
+          "emotion": "anger"
+        },
+        {
+          "start": 1806.236,
+          "end": 1814.844,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "He got left behind because the Count's whipper-in hit him with his whip.",
+          "direction": "smooth, matter-of-fact",
+          "emotion": "joy"
+        },
+        {
+          "start": 1815.094,
+          "end": 1825.164,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "And with good reason. The dogs are running after a fox, when Squeezer goes and starts worrying a sheep!",
+          "direction": "furious, mocking",
+          "emotion": "anger"
+        },
+        {
+          "start": 1825.414,
+          "end": 1829.928,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "I remember everything!",
+          "direction": "boisterous, certain",
+          "emotion": "joy"
+        },
+        {
+          "start": 1830.178,
+          "end": 1831.742,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "I remember too!",
+          "direction": "defiant, shouting",
+          "emotion": "anger"
+        },
+        {
+          "start": 1831.992,
+          "end": 1839.001,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "I remember, too. ... What do you remember?",
+          "direction": "mocking, booming",
+          "emotion": "joy"
+        },
+        {
+          "start": 1839.251,
+          "end": 1849.278,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "My heart ... my foot's gone to sleep. ... I can't ...",
+          "direction": "weak, fading",
+          "emotion": "fear"
+        },
+        {
+          "start": 1849.528,
+          "end": 1864.47,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "My heart. ... What sort of a hunter are you? You ought to go and lie on the kitchen oven and catch blackbeetles, not go after foxes! My heart!",
+          "direction": "scornful, mocking",
+          "emotion": "disgust"
+        },
+        {
+          "start": 1864.72,
+          "end": 1892.472,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Yes really, what sort of a hunter are you, anyway? You ought to sit at home with your palpitations, and not go tracking animals. You could go hunting, but you only go to argue with people and interfere with their dogs and so on. Let's change the subject in case I lose my temper. You're not a hunter at all, anyway!",
+          "direction": "scornful, booming",
+          "emotion": "anger"
+        },
+        {
+          "start": 1892.722,
+          "end": 1907.256,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "And are you a hunter? You only go hunting to get in with the Count and to intrigue. ... Oh, my heart! ... You're an intriguer!",
+          "direction": "furious, accusing",
+          "emotion": "anger"
+        },
+        {
+          "start": 1907.506,
+          "end": 1914.964,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "What? I an intriguer? [Shouts] Shut up!",
+          "direction": "explosive, shouting",
+          "emotion": "anger"
+        },
+        {
+          "start": 1915.214,
+          "end": 1916.34,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Intriguer!",
+          "direction": "sharp, biting",
+          "emotion": "anger"
+        },
+        {
+          "start": 1916.59,
+          "end": 1919.515,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Boy! Pup!",
+          "direction": "insulting, booming",
+          "emotion": "anger"
+        },
+        {
+          "start": 1919.765,
+          "end": 1922.732,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Old rat! Jesuit!",
+          "direction": "venomous, shouting",
+          "emotion": "anger"
+        },
+        {
+          "start": 1922.982,
+          "end": 1929.997,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Shut up or I'll shoot you like a partridge! You fool!",
+          "direction": "furious, threatening",
+          "emotion": "anger"
+        },
+        {
+          "start": 1930.247,
+          "end": 1946.832,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Everybody knows that--oh my heart!--your late wife used to beat you. ... My feet ... temples ... sparks. ... I fall, I fall!",
+          "direction": "delirious, gasping",
+          "emotion": "fear"
+        },
+        {
+          "start": 1947.082,
+          "end": 1953.802,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "And you're under the slipper of your housekeeper!",
+          "direction": "scornful, mocking",
+          "emotion": "anger"
+        },
+        {
+          "start": 1954.052,
+          "end": 1966.397,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "There, there, there ... my heart's burst! My shoulder's come off. ... Where is my shoulder? I die.",
+          "direction": "weak, dying",
+          "emotion": "fear"
+        },
+        {
+          "start": 1966.397,
+          "end": 1967.397,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Falls into an armchair]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1967.397,
+          "end": 1968.406,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "A doctor!",
+          "direction": "desperate, gasping",
+          "emotion": "fear"
+        },
+        {
+          "start": 1968.406,
+          "end": 1969.406,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Faints.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1969.406,
+          "end": 1976.095,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Boy! Milksop! Fool! I'm sick!",
+          "direction": "scornful, booming",
+          "emotion": "anger"
+        },
+        {
+          "start": 1976.095,
+          "end": 1977.095,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Drinks water]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1977.095,
+          "end": 1979.378,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Sick!",
+          "direction": "exasperated, booming",
+          "emotion": "anger"
+        },
+        {
+          "start": 1979.628,
+          "end": 1987.848,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "What sort of a hunter are you? You can't even sit on a horse!",
+          "direction": "scornful, mocking",
+          "emotion": "disgust"
+        },
+        {
+          "start": 1987.848,
+          "end": 1988.848,
+          "type": "staging",
+          "speaker": "",
+          "text": "[To her father]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1988.848,
+          "end": 1996.304,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Papa, what's the matter with him? Papa! Look, papa!",
+          "direction": "panicked, screaming",
+          "emotion": "fear"
+        },
+        {
+          "start": 1996.304,
+          "end": 1997.304,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Screams]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 1997.304,
+          "end": 2001.743,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Ivan Vassilevitch! He's dead!",
+          "direction": "hysterical, wailing",
+          "emotion": "fear"
+        },
+        {
+          "start": 2001.993,
+          "end": 2007.896,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "I'm sick! ... I can't breathe! ... Air!",
+          "direction": "gasping, panicked",
+          "emotion": "fear"
+        },
+        {
+          "start": 2008.146,
+          "end": 2010.85,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "He's dead.",
+          "direction": "hollow, wailing",
+          "emotion": "fear"
+        },
+        {
+          "start": 2010.85,
+          "end": 2011.85,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Pulls LOMOV'S sleeve]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 2011.85,
+          "end": 2018.806,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Ivan Vassilevitch! Ivan Vassilevitch! What have you done to me? He's dead.",
+          "direction": "hysterical, screaming",
+          "emotion": "fear"
+        },
+        {
+          "start": 2018.806,
+          "end": 2019.806,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Falls into an armchair]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 2019.806,
+          "end": 2024.21,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "A doctor, a doctor!",
+          "direction": "panicked, frantic",
+          "emotion": "fear"
+        },
+        {
+          "start": 2024.21,
+          "end": 2025.21,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Hysterics.]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 2025.21,
+          "end": 2030.017,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Oh! ... What is it? What's the matter?",
+          "direction": "alarmed, booming",
+          "emotion": "fear"
+        },
+        {
+          "start": 2030.267,
+          "end": 2036.579,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "[Wails] He's dead ... dead!",
+          "direction": "wailing, hysterical",
+          "emotion": "fear"
+        },
+        {
+          "start": 2036.829,
+          "end": 2039.984,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Who's dead?",
+          "direction": "confused, booming",
+          "emotion": "fear"
+        },
+        {
+          "start": 2039.984,
+          "end": 2040.984,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Looks at LOMOV]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 2040.984,
+          "end": 2047.936,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "So he is! My word! Water! A doctor!",
+          "direction": "panicked, frantic",
+          "emotion": "fear"
+        },
+        {
+          "start": 2047.936,
+          "end": 2048.936,
+          "type": "staging",
+          "speaker": "",
+          "text": "[Lifts a tumbler to LOMOV'S mouth]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 2048.936,
+          "end": 2074.934,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Drink this! ... No, he doesn't drink. ... It means he's dead, and all that. ... I'm the most unhappy of men! Why don't I put a bullet into my brain? Why haven't I cut my throat yet? What am I waiting for? Give me a knife! Give me a pistol!",
+          "direction": "desperate, frantic",
+          "emotion": "fear"
+        },
+        {
+          "start": 2074.934,
+          "end": 2075.934,
+          "type": "staging",
+          "speaker": "",
+          "text": "[LOMOV moves]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 2075.934,
+          "end": 2086.512,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "He seems to be coming round. ... Drink some water! That's right. ...",
+          "direction": "anxious, urgent",
+          "emotion": "fear"
+        },
+        {
+          "start": 2086.762,
+          "end": 2092.303,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "I see stars ... mist. ... Where am I?",
+          "direction": "weak, delirious",
+          "emotion": "fear"
+        },
+        {
+          "start": 2092.553,
+          "end": 2101.642,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Hurry up and get married and--well, to the devil with you! She's willing!",
+          "direction": "exasperated, booming",
+          "emotion": "joy"
+        },
+        {
+          "start": 2101.642,
+          "end": 2102.642,
+          "type": "staging",
+          "speaker": "",
+          "text": "[He puts LOMOV'S hand into his daughter's]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 2102.642,
+          "end": 2111.693,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "She's willing and all that. I give you my blessing and so on. Only leave me in peace!",
+          "direction": "dismissive, booming",
+          "emotion": "joy"
+        },
+        {
+          "start": 2111.943,
+          "end": 2118.448,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "[Getting up] Eh? What? To whom?",
+          "direction": "weak, confused",
+          "emotion": "surprise"
+        },
+        {
+          "start": 2118.698,
+          "end": 2125.634,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "She's willing! Well? Kiss and be damned to you!",
+          "direction": "boisterous, booming",
+          "emotion": "joy"
+        },
+        {
+          "start": 2125.884,
+          "end": 2134.46,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "[Wails] He's alive. . . Yes, yes, I'm willing. ...",
+          "direction": "wailing, relieved",
+          "emotion": "joy"
+        },
+        {
+          "start": 2134.71,
+          "end": 2138.24,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Kiss each other!",
+          "direction": "boisterous, booming",
+          "emotion": "joy"
+        },
+        {
+          "start": 2138.49,
+          "end": 2141.944,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Eh? Kiss whom?",
+          "direction": "weak, confused",
+          "emotion": "surprise"
+        },
+        {
+          "start": 2141.944,
+          "end": 2142.944,
+          "type": "staging",
+          "speaker": "",
+          "text": "[They kiss]",
+          "direction": "",
+          "emotion": ""
+        },
+        {
+          "start": 2142.944,
+          "end": 2164.708,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Very nice, too. Excuse me, what's it all about? Oh, now I understand ... my heart ... stars ... I'm happy. Natalya Stepanovna. ... [Kisses her hand] My foot's gone to sleep. ...",
+          "direction": "weak, relieved",
+          "emotion": "joy"
+        },
+        {
+          "start": 2164.958,
+          "end": 2168.094,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "I ... I'm happy too. ...",
+          "direction": "soft, relieved",
+          "emotion": "joy"
+        },
+        {
+          "start": 2168.344,
+          "end": 2174.992,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "What a weight off my shoulders. ... Ouf!",
+          "direction": "exasperated, relieved",
+          "emotion": "joy"
+        },
+        {
+          "start": 2175.242,
+          "end": 2182.567,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "But ... still you will admit now that Guess is worse than Squeezer.",
+          "direction": "mocking, persistent",
+          "emotion": "disgust"
+        },
+        {
+          "start": 2182.817,
+          "end": 2185.427,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "Better!",
+          "direction": "sharp, defiant",
+          "emotion": "anger"
+        },
+        {
+          "start": 2185.677,
+          "end": 2187.838,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Worse!",
+          "direction": "screaming, defiant",
+          "emotion": "anger"
+        },
+        {
+          "start": 2188.088,
+          "end": 2194.709,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "Well, that's a way to start your family bliss! Have some champagne!",
+          "direction": "boisterous, booming",
+          "emotion": "joy"
+        },
+        {
+          "start": 2194.959,
+          "end": 2198.039,
+          "type": "dialogue",
+          "speaker": "LOMOV",
+          "text": "He's better!",
+          "direction": "sharp, defiant",
+          "emotion": "anger"
+        },
+        {
+          "start": 2198.289,
+          "end": 2202.574,
+          "type": "dialogue",
+          "speaker": "NATALYA STEPANOVNA",
+          "text": "Worse! worse! worse!",
+          "direction": "screaming, defiant",
+          "emotion": "anger"
+        },
+        {
+          "start": 2202.824,
+          "end": 2209.75,
+          "type": "dialogue",
+          "speaker": "CHUBUKOV",
+          "text": "[Trying to shout her down] Champagne! Champagne!",
+          "direction": "shouting, booming",
+          "emotion": "joy"
+        },
+        {
+          "start": 2209.75,
+          "end": 2209.75,
+          "type": "cue",
+          "speaker": "",
+          "text": "CURTAIN",
+          "direction": "",
+          "emotion": ""
+        }
+      ]
+    }
+  ]
+}
